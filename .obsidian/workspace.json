@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Мозговая-Банка-Иллитидов.md",
+                "file": "!!-Главная-!!.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Мозговая-Банка-Иллитидов.md",
+                "file": "!!-Главная-!!.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Мозговая-Банка-Иллитидов.md",
+                "file": "!!-Главная-!!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Мозговая-Банка-Иллитидов.md"
+                "file": "!!-Главная-!!.md"
               }
             }
           }
@@ -147,5 +147,7 @@
     }
   },
   "active": "a2c929f7dd299894",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "Мозговая-Банка-Иллитидов.md"
+  ]
 }
