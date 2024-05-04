@@ -30,9 +30,33 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "23a1e027d18b7975",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "add0909ee636bf93",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Лор и Внутреигровое/📜Мудроград.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -98,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Металлы.md",
+                "file": "Лор и Внутреигровое/📜Мудроград.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -115,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Металлы.md",
+                "file": "Лор и Внутреигровое/📜Мудроград.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -138,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Металлы.md"
+                "file": "Лор и Внутреигровое/📜Мудроград.md"
               }
             }
           }
@@ -159,8 +183,13 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "d4099ae39c043187",
+  "active": "add0909ee636bf93",
   "lastOpenFiles": [
+    "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
+    "Лор и Внутреигровое/📜Мудроград.md",
+    "Лор и Внутреигровое/📜 Башня.md",
+    "Без названия",
+    "Металлы.md",
     "Астральные-Корабли.md",
     "После Инцидента (Новый Мир).md",
     "!!-Главная-!!.md",
