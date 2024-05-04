@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Магические Предметы.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Магические Предметы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Магические Предметы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральный-План.md"
+                "file": "Магические Предметы.md"
               }
             }
           }
@@ -197,6 +197,7 @@
   },
   "active": "c7c11895a23be3d6",
   "lastOpenFiles": [
+    "Астральный-План.md",
     "После Инцидента (Новый Мир).md",
     "!!-Главная-!!.md",
     "Правила Сковок и Модификации.md",
