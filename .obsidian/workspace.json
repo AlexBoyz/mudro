@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Альтернативный-Патч.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Альтернативный-Патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Альтернативный-Патч.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "!!-Главная-!!.md"
+                "file": "Альтернативный-Патч.md"
               }
             }
           }
@@ -185,6 +185,7 @@
   },
   "active": "add0909ee636bf93",
   "lastOpenFiles": [
+    "!!-Главная-!!.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "Лор и Внутреигровое/📜 Башня.md",
@@ -192,7 +193,6 @@
     "Металлы.md",
     "Астральные-Корабли.md",
     "После Инцидента (Новый Мир).md",
-    "!!-Главная-!!.md",
     "Мозговая-Банка-Иллитидов.md"
   ]
 }
