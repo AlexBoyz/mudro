@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Правила Сковок и Модификации.md",
+                "file": "!!-Главная-!!.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Правила Сковок и Модификации.md",
+                "file": "!!-Главная-!!.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Правила Сковок и Модификации.md",
+                "file": "!!-Главная-!!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Правила Сковок и Модификации.md"
+                "file": "!!-Главная-!!.md"
               }
             }
           }
@@ -197,10 +197,10 @@
   },
   "active": "c7c11895a23be3d6",
   "lastOpenFiles": [
+    "Правила Сковок и Модификации.md",
     "Правила Уровней.md",
     "Смешивание Зелий и Вечные Зелья.md",
     "Создание Магических Предметов.md",
-    "Правила Сковок и Модификации.md",
     "Альтернативный-Патч.md",
     "!!-Главная-!!.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
