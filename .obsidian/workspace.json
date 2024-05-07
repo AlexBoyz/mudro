@@ -78,9 +78,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "16e163235744b11c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Скрипка Множества Тонов.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -146,7 +158,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Скрипка Множества Тонов.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +175,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Скрипка Множества Тонов.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +198,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральные-Корабли.md"
+                "file": "Скрипка Множества Тонов.md"
               }
             }
           }
@@ -207,8 +219,10 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "d7c7131fbee49f81",
+  "active": "16e163235744b11c",
   "lastOpenFiles": [
+    "Астральные-Корабли.md",
+    "Скрипка Множества Тонов.md",
     "Альтернативная Метамагия.md",
     "Альтернативные Черты.md",
     "Магические Предметы.md",
@@ -225,7 +239,6 @@
     "Лор и Внутреигровое/📜 Башня.md",
     "Без названия",
     "Металлы.md",
-    "Астральные-Корабли.md",
     "Мозговая-Банка-Иллитидов.md"
   ]
 }
