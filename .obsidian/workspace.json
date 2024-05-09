@@ -97,7 +97,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Металлы.md",
+                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Металлы.md",
+                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Металлы.md",
+                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Металлы.md"
+                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md"
               }
             }
           }
@@ -233,6 +233,7 @@
   },
   "active": "c053c1b818d30a4a",
   "lastOpenFiles": [
+    "Металлы.md",
     "Вера.md",
     "Домен Резни.md",
     "Зона Коллекционера.md",
@@ -253,7 +254,6 @@
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Без названия",
-    "Металлы.md",
     "Мозговая-Банка-Иллитидов.md"
   ]
 }
