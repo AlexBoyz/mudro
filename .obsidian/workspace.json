@@ -121,7 +121,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Вера.md",
                 "mode": "source",
                 "source": false
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Вера.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +211,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Вера.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +234,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "!!-Главная-!!.md"
+                "file": "Вера.md"
               }
             }
           }
@@ -257,6 +257,7 @@
   },
   "active": "ca9fec467d9d8c3e",
   "lastOpenFiles": [
+    "!!-Главная-!!.md",
     "Домен Сражения.md",
     "Домен Резни.md",
     "Домен Магии.md",
@@ -272,7 +273,6 @@
     "Магические Предметы.md",
     "Астральный-План.md",
     "После Инцидента (Новый Мир).md",
-    "!!-Главная-!!.md",
     "Правила Сковок и Модификации.md",
     "Правила Уровней.md",
     "Смешивание Зелий и Вечные Зелья.md",
