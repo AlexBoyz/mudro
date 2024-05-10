@@ -121,7 +121,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Вера.md",
+                "file": "Домен Резни.md",
                 "mode": "source",
                 "source": false
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Вера.md",
+                "file": "Домен Резни.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +211,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Вера.md",
+                "file": "Домен Резни.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +234,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Вера.md"
+                "file": "Домен Резни.md"
               }
             }
           }
@@ -257,15 +257,15 @@
   },
   "active": "ca9fec467d9d8c3e",
   "lastOpenFiles": [
-    "!!-Главная-!!.md",
-    "Домен Сражения.md",
-    "Домен Резни.md",
     "Домен Магии.md",
     "Домен-Пустоты.md",
+    "Домен Сражения.md",
+    "Вера.md",
+    "!!-Главная-!!.md",
+    "Домен Резни.md",
     "Зона Коллекционера.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "Металлы.md",
-    "Вера.md",
     "Альтернативная Метамагия.md",
     "Скрипка Множества Тонов.md",
     "Астральные-Корабли.md",
