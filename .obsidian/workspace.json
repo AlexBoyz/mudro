@@ -121,7 +121,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "Мутации.md",
                 "mode": "source",
                 "source": false
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "Мутации.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +211,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "Мутации.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +234,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Резни.md"
+                "file": "Мутации.md"
               }
             }
           }
@@ -257,12 +257,13 @@
   },
   "active": "ca9fec467d9d8c3e",
   "lastOpenFiles": [
+    "Домен Резни.md",
+    "Мутации.md",
     "Домен Магии.md",
     "Домен-Пустоты.md",
     "Домен Сражения.md",
     "Вера.md",
     "!!-Главная-!!.md",
-    "Домен Резни.md",
     "Зона Коллекционера.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "Металлы.md",
