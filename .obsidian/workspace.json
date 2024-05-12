@@ -126,9 +126,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "758aec742094d9a9",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Свойства Расширения Владений.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 9
+        "currentTab": 10
       }
     ],
     "direction": "vertical"
@@ -194,7 +206,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Мутации.md",
+                "file": "Свойства Расширения Владений.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +223,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Мутации.md",
+                "file": "Свойства Расширения Владений.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +246,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Мутации.md"
+                "file": "Свойства Расширения Владений.md"
               }
             }
           }
@@ -255,10 +267,12 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "ca9fec467d9d8c3e",
+  "active": "758aec742094d9a9",
   "lastOpenFiles": [
-    "Домен Резни.md",
+    "Тестовая Страница.md",
+    "Свойства Расширения Владений.md",
     "Мутации.md",
+    "Домен Резни.md",
     "Домен Магии.md",
     "Домен-Пустоты.md",
     "Домен Сражения.md",
@@ -281,7 +295,6 @@
     "Альтернативный-Патч.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Лор и Внутреигровое/📜 Башня.md",
-    "Без названия",
-    "Мозговая-Банка-Иллитидов.md"
+    "Без названия"
   ]
 }
