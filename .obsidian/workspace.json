@@ -145,7 +145,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативный-Патч.md",
                 "mode": "source",
                 "source": false
               }
@@ -202,7 +202,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 641.5
+    "width": 342.5
   },
   "right": {
     "id": "9be18c9cc9e62467",
@@ -218,7 +218,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативный-Патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -235,7 +235,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативный-Патч.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -258,7 +258,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Свойства Расширения Владений.md"
+                "file": "Альтернативный-Патч.md"
               }
             }
           }
@@ -281,8 +281,8 @@
   },
   "active": "7bdd6907eb608a91",
   "lastOpenFiles": [
-    "Атлетические Приёмы.md",
     "Свойства Расширения Владений.md",
+    "Атлетические Приёмы.md",
     "!!-Главная-!!.md",
     "Тестовая Страница.md",
     "Мутации.md",
