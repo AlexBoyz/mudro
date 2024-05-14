@@ -138,9 +138,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "7bdd6907eb608a91",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Атлетические Приёмы.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 10
+        "currentTab": 11
       }
     ],
     "direction": "vertical"
@@ -206,7 +218,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Атлетические Приёмы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -223,7 +235,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Атлетические Приёмы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -246,7 +258,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Свойства Расширения Владений.md"
+                "file": "Атлетические Приёмы.md"
               }
             }
           }
@@ -267,10 +279,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "758aec742094d9a9",
+  "active": "7bdd6907eb608a91",
   "lastOpenFiles": [
-    "Тестовая Страница.md",
     "Свойства Расширения Владений.md",
+    "Атлетические Приёмы.md",
+    "Тестовая Страница.md",
     "Мутации.md",
     "Домен Резни.md",
     "Домен Магии.md",
@@ -294,7 +307,6 @@
     "Создание Магических Предметов.md",
     "Альтернативный-Патч.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
-    "Лор и Внутреигровое/📜 Башня.md",
     "Без названия"
   ]
 }
