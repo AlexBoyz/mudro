@@ -145,7 +145,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Атлетические Приёмы.md",
                 "mode": "source",
                 "source": false
               }
@@ -218,7 +218,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Атлетические Приёмы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -235,7 +235,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Атлетические Приёмы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -258,7 +258,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативный-Патч.md"
+                "file": "Атлетические Приёмы.md"
               }
             }
           }
@@ -281,6 +281,7 @@
   },
   "active": "7bdd6907eb608a91",
   "lastOpenFiles": [
+    "Альтернативный-Патч.md",
     "Свойства Расширения Владений.md",
     "Атлетические Приёмы.md",
     "!!-Главная-!!.md",
@@ -305,7 +306,6 @@
     "Правила Уровней.md",
     "Смешивание Зелий и Вечные Зелья.md",
     "Создание Магических Предметов.md",
-    "Альтернативный-Патч.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Без названия"
   ]
