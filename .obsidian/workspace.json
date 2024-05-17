@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "⚔️ Бард Аферист.md",
+                "file": "!!-Главная-!!.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "⚔️ Бард Аферист.md",
+                "file": "!!-Главная-!!.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "⚔️ Бард Аферист.md",
+                "file": "!!-Главная-!!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "⚔️ Бард Аферист.md"
+                "file": "!!-Главная-!!.md"
               }
             }
           }
@@ -377,8 +377,8 @@
   },
   "active": "42701389fe520f73",
   "lastOpenFiles": [
-    "Опьянение.md",
     "⚔️ Бард Аферист.md",
+    "Опьянение.md",
     "⚔️ Альтернативный Пурпурный Дракон.md",
     "⚔️ Абсолютный Чемпион.md",
     "⚔️ Паладин Адский Рыцарь.md",
