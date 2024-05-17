@@ -186,9 +186,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "0e4c07dc91bbf6d4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "⚔️ Домен Инквизиции.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 14
+        "currentTab": 15
       }
     ],
     "direction": "vertical"
@@ -254,7 +266,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "⚔️ Альтернативный Бессмертный.md",
+                "file": "⚔️ Домен Инквизиции.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -271,7 +283,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "⚔️ Альтернативный Бессмертный.md",
+                "file": "⚔️ Домен Инквизиции.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -294,7 +306,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "⚔️ Альтернативный Бессмертный.md"
+                "file": "⚔️ Домен Инквизиции.md"
               }
             }
           }
@@ -315,10 +327,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "70ca4c861d6c06e0",
+  "active": "0e4c07dc91bbf6d4",
   "lastOpenFiles": [
-    "⚔️ Абсолютный Берсеркер.md",
     "⚔️ Альтернативный Бессмертный.md",
+    "⚔️ Домен Инквизиции.md",
+    "⚔️ Абсолютный Берсеркер.md",
     "⚔️Абсолютный Чемпион.md",
     "Без названия",
     "Альтернативный-Патч.md",
@@ -342,7 +355,6 @@
     "Альтернативные Черты.md",
     "Магические Предметы.md",
     "После Инцидента (Новый Мир).md",
-    "Правила Сковок и Модификации.md",
-    "Правила Уровней.md"
+    "Правила Сковок и Модификации.md"
   ]
 }
