@@ -150,9 +150,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "c4cfd1707589b106",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Абсолютный Чемпион.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 11
+        "currentTab": 12
       }
     ],
     "direction": "vertical"
@@ -218,7 +230,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Абсолютный Чемпион.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -235,7 +247,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Абсолютный Чемпион.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -258,7 +270,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативный-Патч.md"
+                "file": "Абсолютный Чемпион.md"
               }
             }
           }
@@ -279,11 +291,12 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "7bdd6907eb608a91",
+  "active": "c4cfd1707589b106",
   "lastOpenFiles": [
+    "Альтернативный-Патч.md",
+    "Абсолютный Чемпион.md",
     "Астральный-План.md",
     "Атлетические Приёмы.md",
-    "Альтернативный-Патч.md",
     "Свойства Расширения Владений.md",
     "!!-Главная-!!.md",
     "Тестовая Страница.md",
@@ -306,7 +319,6 @@
     "Правила Уровней.md",
     "Смешивание Зелий и Вечные Зелья.md",
     "Создание Магических Предметов.md",
-    "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Без названия"
   ]
 }
