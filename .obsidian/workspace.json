@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Свойства Расширения Владений.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Свойства Расширения Владений.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Свойства Расширения Владений.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "!!-Главная-!!.md"
+                "file": "Свойства Расширения Владений.md"
               }
             }
           }
@@ -377,6 +377,7 @@
   },
   "active": "42701389fe520f73",
   "lastOpenFiles": [
+    "!!-Главная-!!.md",
     "⚔️ Бард Аферист.md",
     "Опьянение.md",
     "⚔️ Альтернативный Пурпурный Дракон.md",
@@ -393,7 +394,6 @@
     "Астральный-План.md",
     "Атлетические Приёмы.md",
     "Свойства Расширения Владений.md",
-    "!!-Главная-!!.md",
     "Тестовая Страница.md",
     "Мутации.md",
     "Домен Резни.md",
