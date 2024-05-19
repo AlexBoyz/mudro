@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Металлы.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Металлы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Металлы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральные-Корабли.md"
+                "file": "Металлы.md"
               }
             }
           }
@@ -377,6 +377,7 @@
   },
   "active": "42701389fe520f73",
   "lastOpenFiles": [
+    "Астральные-Корабли.md",
     "Создание Магических Предметов.md",
     "Свойства Расширения Владений.md",
     "!!-Главная-!!.md",
@@ -402,7 +403,6 @@
     "Домен-Пустоты.md",
     "Домен Сражения.md",
     "Вера.md",
-    "Зона Коллекционера.md",
-    "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md"
+    "Зона Коллекционера.md"
   ]
 }
