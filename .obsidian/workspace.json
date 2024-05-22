@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Металлы.md",
+                "file": "Правила Сковок и Модификации.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Металлы.md",
+                "file": "Правила Сковок и Модификации.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Металлы.md",
+                "file": "Правила Сковок и Модификации.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Металлы.md"
+                "file": "Правила Сковок и Модификации.md"
               }
             }
           }
@@ -377,6 +377,7 @@
   },
   "active": "42701389fe520f73",
   "lastOpenFiles": [
+    "Металлы.md",
     "Астральные-Корабли.md",
     "Создание Магических Предметов.md",
     "Свойства Расширения Владений.md",
@@ -402,7 +403,6 @@
     "Домен Магии.md",
     "Домен-Пустоты.md",
     "Домен Сражения.md",
-    "Вера.md",
-    "Зона Коллекционера.md"
+    "Вера.md"
   ]
 }
