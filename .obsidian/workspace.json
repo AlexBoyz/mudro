@@ -229,7 +229,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "!!-Главная-!!.md",
                 "mode": "source",
                 "source": false
               }
@@ -302,7 +302,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "!!-Главная-!!.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Резни.md",
+                "file": "!!-Главная-!!.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +342,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Резни.md"
+                "file": "!!-Главная-!!.md"
               }
             }
           }
@@ -365,12 +365,15 @@
   },
   "active": "5f7ec947b9374d46",
   "lastOpenFiles": [
+    "Домен Сражения.md",
+    "Ключи Заклинаний.md",
+    "Мозговая-Банка-Иллитидов.md",
+    "Домен Резни.md",
     "_Sidebar.md",
     "⚔️ Бард Аферист.md",
     "⚔️ Домен Инквизиции.md",
     "Алхимия.md",
     "Уточнения по Рыцарю Эхо.md",
-    "Ключи Заклинаний.md",
     "Богоубийца.md",
     "Home.md",
     "⚔️ Абсолютный Чемпион.md",
@@ -388,9 +391,6 @@
     "Опьянение.md",
     "⚔️ Альтернативный Пурпурный Дракон.md",
     "⚔️ Паладин Адский Рыцарь.md",
-    "⚔️ Паладин Убийца Магов.md",
-    "⚔️ Альтернативный Бессмертный.md",
-    "⚔️ Абсолютный Берсеркер.md",
     "Без названия"
   ]
 }
