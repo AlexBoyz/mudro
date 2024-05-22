@@ -8,18 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a2c929f7dd299894",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "!!-Главная-!!.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "d4099ae39c043187",
             "type": "leaf",
             "state": {
@@ -241,14 +229,14 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 19
+        "currentTab": 18
       }
     ],
     "direction": "vertical"
@@ -314,7 +302,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +342,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Навыков.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -377,13 +365,13 @@
   },
   "active": "a5395afaacaeb685",
   "lastOpenFiles": [
-    "Домен Резни.md",
+    "Home.md",
+    "!!-Главная-!!.md",
     "Домен Навыков.md",
+    "Домен Резни.md",
     "Домен Сражения.md",
     "Домен Магии.md",
     "Домен-Пустоты.md",
-    "Home.md",
-    "!!-Главная-!!.md",
     "_Sidebar.md",
     "Ключи Заклинаний.md",
     "Мозговая-Банка-Иллитидов.md",
