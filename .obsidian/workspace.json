@@ -229,14 +229,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Домен Резни.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a5395afaacaeb685",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Домен Навыков.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 18
+        "currentTab": 19
       }
     ],
     "direction": "vertical"
@@ -302,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Домен Навыков.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Домен Навыков.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Домен Навыков.md"
               }
             }
           }
@@ -363,15 +375,17 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "5f7ec947b9374d46",
+  "active": "a5395afaacaeb685",
   "lastOpenFiles": [
-    "!!-Главная-!!.md",
-    "Home.md",
-    "_Sidebar.md",
+    "Домен-Пустоты.md",
     "Домен Сражения.md",
+    "Домен Навыков.md",
+    "Домен Резни.md",
+    "Home.md",
+    "!!-Главная-!!.md",
+    "_Sidebar.md",
     "Ключи Заклинаний.md",
     "Мозговая-Банка-Иллитидов.md",
-    "Домен Резни.md",
     "⚔️ Бард Аферист.md",
     "⚔️ Домен Инквизиции.md",
     "Алхимия.md",
@@ -389,8 +403,6 @@
     "Металлы.md",
     "Свойства Расширения Владений.md",
     "Опьянение.md",
-    "⚔️ Альтернативный Пурпурный Дракон.md",
-    "⚔️ Паладин Адский Рыцарь.md",
     "Без названия"
   ]
 }
