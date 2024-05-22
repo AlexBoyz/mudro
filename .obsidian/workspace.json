@@ -229,7 +229,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "mode": "source",
                 "source": false
               }
@@ -302,7 +302,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +342,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Навыков.md"
+                "file": "Обучение-Навыкам-и-Чертам.md"
               }
             }
           }
@@ -365,10 +365,10 @@
   },
   "active": "a5395afaacaeb685",
   "lastOpenFiles": [
+    "Домен Навыков.md",
     "_Sidebar.md",
     "Home.md",
     "!!-Главная-!!.md",
-    "Домен Навыков.md",
     "Домен Резни.md",
     "Домен Сражения.md",
     "Домен Магии.md",
