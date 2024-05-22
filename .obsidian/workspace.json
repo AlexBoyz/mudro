@@ -229,7 +229,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -302,7 +302,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "!!-Главная-!!.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +342,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "!!-Главная-!!.md"
+                "file": "Home.md"
               }
             }
           }
@@ -363,10 +363,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "01d020945c28b9c6",
+  "active": "5f7ec947b9374d46",
   "lastOpenFiles": [
-    "_Sidebar.md",
+    "!!-Главная-!!.md",
     "Home.md",
+    "_Sidebar.md",
     "Домен Сражения.md",
     "Ключи Заклинаний.md",
     "Мозговая-Банка-Иллитидов.md",
@@ -378,7 +379,6 @@
     "Богоубийца.md",
     "⚔️ Абсолютный Чемпион.md",
     "_Footer.md",
-    "!!-Главная-!!.md",
     "Астральные-Корабли.md",
     "Зона Коллекционера.md",
     "Мутации.md",
