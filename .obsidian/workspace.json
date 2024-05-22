@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Богоубийца.md",
+                "file": "_Footer.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Богоубийца.md",
+                "file": "_Footer.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Богоубийца.md",
+                "file": "_Footer.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Богоубийца.md"
+                "file": "_Footer.md"
               }
             }
           }
@@ -377,6 +377,10 @@
   },
   "active": "42701389fe520f73",
   "lastOpenFiles": [
+    "!!-Главная-!!.md",
+    "_Footer.md",
+    "Богоубийца.md",
+    "Home.md",
     "Астральные-Корабли.md",
     "Алхимия.md",
     "Зона Коллекционера.md",
@@ -387,7 +391,6 @@
     "Правила Сковок и Модификации.md",
     "Металлы.md",
     "Свойства Расширения Владений.md",
-    "!!-Главная-!!.md",
     "⚔️ Бард Аферист.md",
     "Опьянение.md",
     "⚔️ Альтернативный Пурпурный Дракон.md",
@@ -400,9 +403,6 @@
     "Без названия",
     "Альтернативный-Патч.md",
     "Астральный-План.md",
-    "Атлетические Приёмы.md",
-    "Тестовая Страница.md",
-    "Домен Резни.md",
-    "Домен Магии.md"
+    "Атлетические Приёмы.md"
   ]
 }
