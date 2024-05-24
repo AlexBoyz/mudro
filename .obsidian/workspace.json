@@ -229,7 +229,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Альтернативный-Патч.md",
                 "mode": "source",
                 "source": false
               }
@@ -302,7 +302,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Альтернативный-Патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Альтернативный-Патч.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +342,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md"
+                "file": "Альтернативный-Патч.md"
               }
             }
           }
@@ -365,6 +365,7 @@
   },
   "active": "a5395afaacaeb685",
   "lastOpenFiles": [
+    "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
     "_Sidebar.md",
     "Home.md",
@@ -390,7 +391,6 @@
     "Пассивная Концентрация.md",
     "Правила Сковок и Модификации.md",
     "Металлы.md",
-    "Свойства Расширения Владений.md",
     "Без названия"
   ]
 }
