@@ -253,7 +253,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Альтернативные Воззвания.md",
                 "mode": "source",
                 "source": false
               }
@@ -326,7 +326,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Альтернативные Воззвания.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -343,7 +343,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Альтернативные Воззвания.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -366,7 +366,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Дополнительные Заклинания.md"
+                "file": "Альтернативные Воззвания.md"
               }
             }
           }
@@ -389,8 +389,8 @@
   },
   "active": "ed7eba957aad3cce",
   "lastOpenFiles": [
-    "Альтернативные Воззвания.md",
     "Дополнительные Заклинания.md",
+    "Альтернативные Воззвания.md",
     "Альтернативная Метамагия.md",
     "Home.md",
     "_Sidebar.md",
