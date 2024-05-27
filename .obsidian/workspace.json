@@ -253,7 +253,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Алхимия.md",
                 "mode": "source",
                 "source": false
               }
@@ -326,7 +326,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -343,7 +343,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Дополнительные Заклинания.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -366,7 +366,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Дополнительные Заклинания.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -389,9 +389,11 @@
   },
   "active": "ed7eba957aad3cce",
   "lastOpenFiles": [
+    "Магические Предметы.md",
+    "Алхимия.md",
     "Альтернативные Воззвания.md",
-    "Альтернативный-Патч.md",
     "Дополнительные Заклинания.md",
+    "Альтернативный-Патч.md",
     "Альтернативная Метамагия.md",
     "Home.md",
     "_Sidebar.md",
@@ -408,13 +410,11 @@
     "Мозговая-Банка-Иллитидов.md",
     "⚔️ Бард Аферист.md",
     "⚔️ Домен Инквизиции.md",
-    "Алхимия.md",
     "Уточнения по Рыцарю Эхо.md",
     "Богоубийца.md",
     "⚔️ Абсолютный Чемпион.md",
     "_Footer.md",
     "Астральные-Корабли.md",
-    "Зона Коллекционера.md",
     "Без названия"
   ]
 }
