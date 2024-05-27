@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Альтернативная Метамагия.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Альтернативная Метамагия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Альтернативная Метамагия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативные Воззвания.md"
+                "file": "Альтернативная Метамагия.md"
               }
             }
           }
@@ -377,9 +377,9 @@
   },
   "active": "ca5ce55fbb2663e0",
   "lastOpenFiles": [
+    "Альтернативные Воззвания.md",
     "Home.md",
     "_Sidebar.md",
-    "Альтернативные Воззвания.md",
     "Альтернативная Метамагия.md",
     "Альтернативные Черты.md",
     "Альтернативное Оружие.md",
