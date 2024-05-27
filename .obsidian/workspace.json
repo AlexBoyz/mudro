@@ -246,9 +246,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "ed7eba957aad3cce",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Альтернативные Воззвания.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 19
+        "currentTab": 20
       }
     ],
     "direction": "vertical"
@@ -375,10 +387,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "ca5ce55fbb2663e0",
+  "active": "ed7eba957aad3cce",
   "lastOpenFiles": [
-    "Альтернативная Метамагия.md",
+    "Дополнительные Заклинания.md",
     "Альтернативные Воззвания.md",
+    "Альтернативная Метамагия.md",
     "Home.md",
     "_Sidebar.md",
     "Альтернативные Черты.md",
@@ -402,7 +415,6 @@
     "_Footer.md",
     "Астральные-Корабли.md",
     "Зона Коллекционера.md",
-    "Мутации.md",
     "Без названия"
   ]
 }
