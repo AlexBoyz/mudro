@@ -241,7 +241,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -314,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -331,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативные Воззвания.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -354,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативные Воззвания.md"
+                "file": "Home.md"
               }
             }
           }
@@ -377,14 +377,14 @@
   },
   "active": "ca5ce55fbb2663e0",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "Альтернативные Воззвания.md",
     "Альтернативная Метамагия.md",
     "Альтернативные Черты.md",
-    "Альтернативные Воззвания.md",
     "Альтернативное Оружие.md",
     "Альтернативный-Патч.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
-    "_Sidebar.md",
     "Home.md",
     "!!-Главная-!!.md",
     "Домен Резни.md",
