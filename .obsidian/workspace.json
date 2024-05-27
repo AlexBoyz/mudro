@@ -234,9 +234,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "ca5ce55fbb2663e0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Альтернативные Воззвания.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 18
+        "currentTab": 19
       }
     ],
     "direction": "vertical"
@@ -302,7 +314,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Альтернативные Воззвания.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -319,7 +331,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Альтернативные Воззвания.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -342,7 +354,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативный-Патч.md"
+                "file": "Альтернативные Воззвания.md"
               }
             }
           }
@@ -363,8 +375,13 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "a5395afaacaeb685",
+  "active": "ca5ce55fbb2663e0",
   "lastOpenFiles": [
+    "Альтернативная Метамагия.md",
+    "Альтернативные Черты.md",
+    "Альтернативные Воззвания.md",
+    "Альтернативное Оружие.md",
+    "Альтернативный-Патч.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
     "_Sidebar.md",
@@ -386,11 +403,6 @@
     "Астральные-Корабли.md",
     "Зона Коллекционера.md",
     "Мутации.md",
-    "Создание Магических Предметов.md",
-    "Правила Уровней.md",
-    "Пассивная Концентрация.md",
-    "Правила Сковок и Модификации.md",
-    "Металлы.md",
     "Без названия"
   ]
 }
