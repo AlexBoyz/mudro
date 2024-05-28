@@ -265,7 +265,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Кисть Бога.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -338,7 +338,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Кисть Бога.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -355,7 +355,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Кисть Бога.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -378,7 +378,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Кисть Бога.md"
+                "file": "Home.md"
               }
             }
           }
@@ -401,8 +401,9 @@
   },
   "active": "4621fcfbb530c6b5",
   "lastOpenFiles": [
-    "Богоубийца.md",
+    "_Sidebar.md",
     "Кисть Бога.md",
+    "Богоубийца.md",
     "Алхимия.md",
     "Магические Предметы.md",
     "Альтернативные Воззвания.md",
@@ -410,7 +411,6 @@
     "Альтернативный-Патч.md",
     "Альтернативная Метамагия.md",
     "Home.md",
-    "_Sidebar.md",
     "Альтернативные Черты.md",
     "Альтернативное Оружие.md",
     "Обучение-Навыкам-и-Чертам.md",
