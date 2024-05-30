@@ -1,4 +1,5 @@
-### Дополнения и Изменения Правил
+<details><summary><b>Дополнения и Изменения Правил</b></summary>
+
 [**Альтернативный Патч**](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%9F%D0%B0%D1%82%D1%87)\
 [Альтернативные Черты](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%A7%D0%B5%D1%80%D1%82%D1%8B)\
 [Альтернативное Оружие](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%BE%D0%B5-%D0%9E%D1%80%D1%83%D0%B6%D0%B8%D0%B5)\
@@ -8,8 +9,12 @@
 [Опьянение](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9E%D0%BF%D1%8C%D1%8F%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5)\
 [Правила Уровней](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%A3%D1%80%D0%BE%D0%B2%D0%BD%D0%B5%D0%B9)\
 [Убийство во сне](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%A3%D0%B1%D0%B8%D0%B9%D1%81%D1%82%D0%B2%D0%BE-%D0%B2%D0%BE-%D1%81%D0%BD%D0%B5)\
-[Экстремальная Температура](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%AD%D0%BA%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%A2%D0%B5%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0)
-### Магия
+[Экстремальная Температура](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%AD%D0%BA%D1%81%D1%82%D1%80%D0%B5%D0%BC%D0%B0%D0%BB%D1%8C%D0%BD%D0%B0%D1%8F-%D0%A2%D0%B5%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D1%83%D1%80%D0%B0
+
+</details>
+
+<details><summary><b>Магия</b></summary>
+
 [Алхимия](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%85%D0%B8%D0%BC%D0%B8%D1%8F)\
 [Альтернативная Метамагия](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D0%B0%D1%8F-%D0%9C%D0%B5%D1%82%D0%B0%D0%BC%D0%B0%D0%B3%D0%B8%D1%8F)\
 [Альтернативные Воззвания](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B5-%D0%92%D0%BE%D0%B7%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F)\
@@ -20,7 +25,11 @@
 [Смешивание Зелий и Вечные Зелья](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%A1%D0%BC%D0%B5%D1%88%D0%B8%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%97%D0%B5%D0%BB%D0%B8%D0%B9-%D0%B8-%D0%92%D0%B5%D1%87%D0%BD%D1%8B%D0%B5-%D0%97%D0%B5%D0%BB%D1%8C%D1%8F)\
 [Свойства Расширения Владений](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%A1%D0%B2%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D0%A0%D0%B0%D1%81%D1%88%D0%B8%D1%80%D0%B5%D0%BD%D0%B8%D1%8F-%D0%92%D0%BB%D0%B0%D0%B4%D0%B5%D0%BD%D0%B8%D0%B9)\
 [Правила Сковок и Модификации](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9F%D1%80%D0%B0%D0%B2%D0%B8%D0%BB%D0%B0-%D0%A1%D0%BA%D0%BE%D0%B2%D0%BE%D0%BA-%D0%B8-%D0%9C%D0%BE%D0%B4%D0%B8%D1%84%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D0%B8)
-### Классы и Расы
+
+</details>
+
+<details><summary><b>Классы и Расы</b></summary>
+
 [Уточнения по Рыцарю Эхо](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%A3%D1%82%D0%BE%D1%87%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BF%D0%BE-%D0%A0%D1%8B%D1%86%D0%B0%D1%80%D1%8E-%D0%AD%D1%85%D0%BE)\
 [⚔️ Абсолютный Берсеркер](https://github.com/CatacombNoop/ktms-tokens/wiki/%E2%9A%94%EF%B8%8F-%D0%90%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D1%8B%D0%B9-%D0%91%D0%B5%D1%80%D1%81%D0%B5%D1%80%D0%BA%D0%B5%D1%80)\
 [⚔️ Абсолютный Чемпион](https://github.com/CatacombNoop/ktms-tokens/wiki/%E2%9A%94%EF%B8%8F-%D0%90%D0%B1%D1%81%D0%BE%D0%BB%D1%8E%D1%82%D0%BD%D1%8B%D0%B9-%D0%A7%D0%B5%D0%BC%D0%BF%D0%B8%D0%BE%D0%BD)\
@@ -30,7 +39,11 @@
 [⚔️ Домен Инквизиции](https://github.com/CatacombNoop/ktms-tokens/wiki/%E2%9A%94%EF%B8%8F-%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%98%D0%BD%D0%BA%D0%B2%D0%B8%D0%B7%D0%B8%D1%86%D0%B8%D0%B8)\
 [⚔️ Паладин Адский Рыцарь](https://github.com/CatacombNoop/ktms-tokens/wiki/%E2%9A%94%EF%B8%8F-%D0%9F%D0%B0%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD-%D0%90%D0%B4%D1%81%D0%BA%D0%B8%D0%B9-%D0%A0%D1%8B%D1%86%D0%B0%D1%80%D1%8C)\
 [⚔️ Паладин Убийца Магов](https://github.com/CatacombNoop/ktms-tokens/wiki/%E2%9A%94%EF%B8%8F-%D0%9F%D0%B0%D0%BB%D0%B0%D0%B4%D0%B8%D0%BD-%D0%A3%D0%B1%D0%B8%D0%B9%D1%86%D0%B0-%D0%9C%D0%B0%D0%B3%D0%BE%D0%B2)
-### Божественность
+
+</details>
+
+<details><summary><b>Божественность</b></summary>
+
 [Богоубийца](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%91%D0%BE%D0%B3%D0%BE%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D0%B0)\
 [Кисть Бога](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9A%D0%B8%D1%81%D1%82%D1%8C-%D0%91%D0%BE%D0%B3%D0%B0)\
 [Вера](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%92%D0%B5%D1%80%D0%B0)
@@ -41,23 +54,24 @@
 - [Домен Навыков](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9D%D0%B0%D0%B2%D1%8B%D0%BA%D0%BE%D0%B2)
 - Домен Времени
 - Домен Жизни
-### Аберрации и Коллекционер
+</details>
+
+<details><summary><b>Аберрации и Коллекционер</b></summary>
+
 [Зона Коллекционера](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%97%D0%BE%D0%BD%D0%B0-%D0%9A%D0%BE%D0%BB%D0%BB%D0%B5%D0%BA%D1%86%D0%B8%D0%BE%D0%BD%D0%B5%D1%80%D0%B0)\
 [Яблоки Навыков](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%AF%D0%B1%D0%BB%D0%BE%D0%BA%D0%B8-%D0%9D%D0%B0%D0%B2%D1%8B%D0%BA%D0%BE%D0%B2)\
 [Мозговая Банка Иллитидов](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9C%D0%BE%D0%B7%D0%B3%D0%BE%D0%B2%D0%B0%D1%8F-%D0%91%D0%B0%D0%BD%D0%BA%D0%B0-%D0%98%D0%BB%D0%BB%D0%B8%D1%82%D0%B8%D0%B4%D0%BE%D0%B2)
 
-### Другие Миры
+</details>
+
+<details><summary><b>Другие Миры</b></summary>
 [После Инцидента (Новый Мир)](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9F%D0%BE%D1%81%D0%BB%D0%B5-%D0%98%D0%BD%D1%86%D0%B8%D0%B4%D0%B5%D0%BD%D1%82%D0%B0-(%D0%9D%D0%BE%D0%B2%D1%8B%D0%B9-%D0%9C%D0%B8%D1%80))\
 [Астральный План](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD)\
 [Астральные Корабли](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%9A%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D0%B8)
 
-### Лор
-[📜 Башня](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C-%D0%91%D0%B0%D1%88%D0%BD%D1%8F)\
-[📜 Частичная История За Полтора Года](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C-%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%97%D0%B0-%D0%9F%D0%BE%D0%BB%D1%82%D0%BE%D1%80%D0%B0-%D0%93%D0%BE%D0%B4%D0%B0)\
-[📜Степинская Область и имущество Мудрецов](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C%D0%A1%D1%82%D0%B5%D0%BF%D0%B8%D0%BD%D1%81%D0%BA%D0%B0%D1%8F-%D0%9E%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C-%D0%B8-%D0%B8%D0%BC%D1%83%D1%89%D0%B5%D1%81%D1%82%D0%B2%D0%BE-%D0%9C%D1%83%D0%B4%D1%80%D0%B5%D1%86%D0%BE%D0%B2)
+</details>
 
-
-<h3><details><summary><b>Лор</b></summary></h3>
+<details><summary><b>Лор</b></summary>
 
 [📜 Башня](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C-%D0%91%D0%B0%D1%88%D0%BD%D1%8F)\
 [📜 Частичная История За Полтора Года](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C-%D0%A7%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D0%B0%D1%8F-%D0%98%D1%81%D1%82%D0%BE%D1%80%D0%B8%D1%8F-%D0%97%D0%B0-%D0%9F%D0%BE%D0%BB%D1%82%D0%BE%D1%80%D0%B0-%D0%93%D0%BE%D0%B4%D0%B0)\
