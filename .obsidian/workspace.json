@@ -265,7 +265,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральные-Корабли.md",
                 "mode": "source",
                 "source": false
               }
@@ -338,7 +338,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральные-Корабли.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -355,7 +355,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральные-Корабли.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -378,7 +378,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Астральные-Корабли.md"
               }
             }
           }
@@ -399,10 +399,10 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "4621fcfbb530c6b5",
+  "active": "01d020945c28b9c6",
   "lastOpenFiles": [
-    "Home.md",
     "_Sidebar.md",
+    "Home.md",
     "⚔️ Абсолютный Берсеркер.md",
     "Астральные-Корабли.md",
     "Альтернативные Воззвания.md",
