@@ -265,7 +265,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -338,7 +338,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -355,7 +355,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -378,7 +378,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральные-Корабли.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -401,6 +401,7 @@
   },
   "active": "4621fcfbb530c6b5",
   "lastOpenFiles": [
+    "Астральные-Корабли.md",
     "Альтернативные Воззвания.md",
     "Альтернативные Черты.md",
     "Альтернативный-Патч.md",
@@ -426,7 +427,6 @@
     "⚔️ Домен Инквизиции.md",
     "Уточнения по Рыцарю Эхо.md",
     "⚔️ Абсолютный Чемпион.md",
-    "_Footer.md",
     "Без названия"
   ]
 }
