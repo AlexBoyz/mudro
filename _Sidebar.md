@@ -1,3 +1,5 @@
+![](https://avatars.githubusercontent.com/u/52082573?s=48&v=4)
+
 <details><summary><b>Дополнения и Изменения Правил</b></summary>
 
 [**Альтернативный Патч**](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%9F%D0%B0%D1%82%D1%87)\

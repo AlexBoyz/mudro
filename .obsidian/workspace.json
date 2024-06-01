@@ -277,7 +277,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -350,7 +350,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -367,7 +367,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -390,7 +390,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативная Метамагия.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -413,6 +413,9 @@
   },
   "active": "31d3d98783f224f5",
   "lastOpenFiles": [
+    "Алхимия.md",
+    "Атлетические Приёмы.md",
+    "Альтернативная Метамагия.md",
     "Астральные-Корабли.md",
     "Home.md",
     "_Sidebar.md",
@@ -426,10 +429,8 @@
     "Альтернативный-Патч.md",
     "Кисть Бога.md",
     "Богоубийца.md",
-    "Алхимия.md",
     "Магические Предметы.md",
     "Дополнительные Заклинания.md",
-    "Альтернативная Метамагия.md",
     "Альтернативное Оружие.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
@@ -438,7 +439,6 @@
     "Домен Сражения.md",
     "Домен Магии.md",
     "Домен-Пустоты.md",
-    "Ключи Заклинаний.md",
     "Без названия"
   ]
 }
