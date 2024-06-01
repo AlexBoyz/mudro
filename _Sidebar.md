@@ -1,4 +1,4 @@
-![](https://avatars.githubusercontent.com/u/52082573?s=48&v=4)
+![](https://avatars.githubusercontent.com/u/52082573?s=24&v=4)
 
 <details><summary><b>Дополнения и Изменения Правил</b></summary>
 
