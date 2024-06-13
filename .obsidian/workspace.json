@@ -337,7 +337,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативное Оружие.md",
+                "file": "Грешность и Дары.md",
                 "mode": "source",
                 "source": false
               }
@@ -410,7 +410,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативное Оружие.md",
+                "file": "Грешность и Дары.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -427,7 +427,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативное Оружие.md",
+                "file": "Грешность и Дары.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -450,7 +450,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативное Оружие.md"
+                "file": "Грешность и Дары.md"
               }
             }
           }
@@ -473,6 +473,7 @@
   },
   "active": "3ec31b1919d6b935",
   "lastOpenFiles": [
+    "Альтернативное Оружие.md",
     "Лор и Внутреигровое/📜 Военнослужащие Астрала.md",
     "Астральные-Корабли.md",
     "Home.md",
@@ -496,7 +497,6 @@
     "Богоубийца.md",
     "Магические Предметы.md",
     "Дополнительные Заклинания.md",
-    "Альтернативное Оружие.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
     "Без названия"
