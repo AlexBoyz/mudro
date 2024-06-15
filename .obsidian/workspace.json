@@ -337,7 +337,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Магические Предметы.md",
+                "file": "Грешность и Дары.md",
                 "mode": "source",
                 "source": false
               }
@@ -394,7 +394,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 342.5
+    "width": 529.5
   },
   "right": {
     "id": "9be18c9cc9e62467",
@@ -410,7 +410,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические Предметы.md",
+                "file": "Грешность и Дары.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -427,7 +427,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические Предметы.md",
+                "file": "Грешность и Дары.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -450,7 +450,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические Предметы.md"
+                "file": "Грешность и Дары.md"
               }
             }
           }
@@ -473,6 +473,7 @@
   },
   "active": "3ec31b1919d6b935",
   "lastOpenFiles": [
+    "Магические Предметы.md",
     "Грешность и Дары.md",
     "Альтернативное Оружие.md",
     "Лор и Внутреигровое/📜 Военнослужащие Астрала.md",
@@ -495,7 +496,6 @@
     "Альтернативный-Патч.md",
     "Кисть Бога.md",
     "Богоубийца.md",
-    "Магические Предметы.md",
     "Дополнительные Заклинания.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
