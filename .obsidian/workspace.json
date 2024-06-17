@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Вера.md",
+                "file": "Алхимия.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Вера.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Вера.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Вера.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -148,6 +148,7 @@
   },
   "active": "51885c66a24d1051",
   "lastOpenFiles": [
+    "Вера.md",
     "Астральные-Корабли.md",
     "Альтернативные Черты.md",
     "Алхимия.md",
@@ -158,7 +159,6 @@
     "Пассивная Концентрация.md",
     "Правила Сковок и Модификации.md",
     "Грешность и Дары.md",
-    "Вера.md",
     "Дополнительные Заклинания.md",
     "_Sidebar.md",
     "Home.md",
