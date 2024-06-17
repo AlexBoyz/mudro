@@ -342,9 +342,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "0199c19038ea2c62",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Алхимия.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 27
+        "currentTab": 28
       }
     ],
     "direction": "vertical"
@@ -410,7 +422,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Грешность и Дары.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -427,7 +439,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Грешность и Дары.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -450,7 +462,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Грешность и Дары.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -471,9 +483,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "3ec31b1919d6b935",
+  "active": "0199c19038ea2c62",
   "lastOpenFiles": [
     "Магические Предметы.md",
+    "Алхимия.md",
+    "Обучение-Навыкам-и-Чертам.md",
     "Грешность и Дары.md",
     "Альтернативное Оружие.md",
     "Лор и Внутреигровое/📜 Военнослужащие Астрала.md",
@@ -485,7 +499,6 @@
     "Лор и Внутреигровое/📜 Башня.md",
     "Сфера Планов.md",
     "Цены Зелий.md",
-    "Алхимия.md",
     "Атлетические Приёмы.md",
     "Альтернативная Метамагия.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
@@ -497,7 +510,6 @@
     "Кисть Бога.md",
     "Богоубийца.md",
     "Дополнительные Заклинания.md",
-    "Обучение-Навыкам-и-Чертам.md",
     "Домен Навыков.md",
     "Без названия"
   ]
