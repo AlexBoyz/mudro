@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Цены Зелий.md",
+                "file": "Алхимия.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Цены Зелий.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Цены Зелий.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Цены Зелий.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -146,15 +146,16 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "01d020945c28b9c6",
+  "active": "51885c66a24d1051",
   "lastOpenFiles": [
-    "Астральный-План.md",
-    "Алхимия.md",
-    "Грешность и Дары.md",
+    "_Sidebar.md",
     "Home.md",
+    "Алхимия.md",
+    "Цены Зелий.md",
+    "Астральный-План.md",
+    "Грешность и Дары.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Сфера Планов.md",
-    "Цены Зелий.md",
     "Астральные-Корабли.md",
     "Альтернативные Воззвания.md",
     "Альтернативный-Патч.md",
@@ -173,7 +174,6 @@
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "Металлы.md",
     "Магические Предметы.md",
-    "Обучение-Навыкам-и-Чертам.md",
     "Без названия"
   ]
 }
