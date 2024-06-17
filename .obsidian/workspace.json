@@ -65,8 +65,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -147,7 +146,7 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "51885c66a24d1051",
+  "active": "01d020945c28b9c6",
   "lastOpenFiles": [
     "Астральный-План.md",
     "Алхимия.md",
