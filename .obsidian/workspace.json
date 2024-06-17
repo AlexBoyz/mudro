@@ -4,287 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "da3a82b958a9c4aa",
+        "id": "bb18ed4c054e0f25",
         "type": "tabs",
         "children": [
           {
-            "id": "d4099ae39c043187",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Металлы.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "23a1e027d18b7975",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "add0909ee636bf93",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативный-Патч.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c7c11895a23be3d6",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативные Черты.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "d7c7131fbee49f81",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Астральные-Корабли.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "16e163235744b11c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативная Метамагия.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c053c1b818d30a4a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Домен Резни.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "733797e411e1afd4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Домен Сражения.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "ca9fec467d9d8c3e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Мутации.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "758aec742094d9a9",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Свойства Расширения Владений.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "7bdd6907eb608a91",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативный-Патч.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "c4cfd1707589b106",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Абсолютный Чемпион.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "29b7a024fb84c5eb",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Абсолютный Берсеркер.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "70ca4c861d6c06e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Альтернативный Бессмертный.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "0e4c07dc91bbf6d4",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Домен Инквизиции.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "05284ded9ea1840f",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Альтернативный Пурпурный Дракон.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "72c9018f49ae22ae",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "⚔️ Паладин Убийца Магов.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "5f7ec947b9374d46",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Домен Резни.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "a5395afaacaeb685",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативный-Патч.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "ca5ce55fbb2663e0",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Альтернативные Воззвания.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "ed7eba957aad3cce",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Алхимия.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "4621fcfbb530c6b5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Лор и Внутреигровое/📜 Башня.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "31d3d98783f224f5",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Астральные-Корабли.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "cbf2ec59abf431ce",
+            "id": "51885c66a24d1051",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -294,69 +18,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "6b4f7a0a715ca5f3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Сфера Планов.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "d6f4b8d412c2bf4d",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Лор и Внутреигровое/📜 Башня.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "a6fbee5bcdfec5ba",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Home.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "3ec31b1919d6b935",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Грешность и Дары.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "0199c19038ea2c62",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Алхимия.md",
-                "mode": "source",
-                "source": false
-              }
-            }
           }
-        ],
-        "currentTab": 28
+        ]
       }
     ],
     "direction": "vertical"
@@ -385,7 +48,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Восстановление Языков",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -402,7 +65,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -422,7 +86,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Цены Зелий.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -439,7 +103,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Цены Зелий.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -462,7 +126,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Алхимия.md"
+                "file": "Цены Зелий.md"
               }
             }
           }
@@ -483,34 +147,34 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "0199c19038ea2c62",
+  "active": "51885c66a24d1051",
   "lastOpenFiles": [
-    "Магические Предметы.md",
+    "Астральный-План.md",
     "Алхимия.md",
-    "Обучение-Навыкам-и-Чертам.md",
     "Грешность и Дары.md",
-    "Альтернативное Оружие.md",
-    "Лор и Внутреигровое/📜 Военнослужащие Астрала.md",
-    "Астральные-Корабли.md",
     "Home.md",
-    "_Sidebar.md",
-    "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
-    "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Сфера Планов.md",
     "Цены Зелий.md",
-    "Атлетические Приёмы.md",
-    "Альтернативная Метамагия.md",
-    "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
-    "Лор и Внутреигровое/📜 Ликвидаторы.md",
-    "⚔️ Абсолютный Берсеркер.md",
+    "Астральные-Корабли.md",
     "Альтернативные Воззвания.md",
-    "Альтернативные Черты.md",
     "Альтернативный-Патч.md",
-    "Кисть Бога.md",
-    "Богоубийца.md",
-    "Дополнительные Заклинания.md",
-    "Домен Навыков.md",
+    "Домен Резни.md",
+    "⚔️ Паладин Убийца Магов.md",
+    "⚔️ Альтернативный Пурпурный Дракон.md",
+    "⚔️ Домен Инквизиции.md",
+    "⚔️ Альтернативный Бессмертный.md",
+    "⚔️ Абсолютный Берсеркер.md",
+    "⚔️ Абсолютный Чемпион.md",
+    "Свойства Расширения Владений.md",
+    "Мутации.md",
+    "Домен Сражения.md",
+    "Альтернативная Метамагия.md",
+    "Альтернативные Черты.md",
+    "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
+    "Металлы.md",
+    "Магические Предметы.md",
+    "Обучение-Навыкам-и-Чертам.md",
     "Без названия"
   ]
 }
