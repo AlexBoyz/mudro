@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Грешность-и-Дары.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Грешность-и-Дары.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Грешность-и-Дары.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативные-Черты.md"
+                "file": "Грешность-и-Дары.md"
               }
             }
           }
@@ -148,11 +148,11 @@
   },
   "active": "51885c66a24d1051",
   "lastOpenFiles": [
-    "Грешность-и-Дары.md",
+    "Домен Магии.md",
     "Альтернативные-Черты.md",
+    "Грешность-и-Дары.md",
     "Альтернативный-Патч.md",
     "Астральный-План.md",
-    "Домен Магии.md",
     "После Инцидента (Новый Мир).md",
     "Магические-Предметы.md",
     "Атлетические-Приёмы.md",
