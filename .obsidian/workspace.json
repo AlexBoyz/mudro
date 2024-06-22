@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Магии.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Магии.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Магии.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Сражения.md"
+                "file": "Домен Магии.md"
               }
             }
           }
@@ -149,10 +149,11 @@
   "active": "51885c66a24d1051",
   "lastOpenFiles": [
     "Домен Навыков.md",
-    "Домен Магии.md",
     "Домен-Пустоты.md",
-    "Домен Резни.md",
+    "Домен Магии.md",
     "Домен Сражения.md",
+    "Ключи Заклинаний.md",
+    "Домен Резни.md",
     "Альтернативная Метамагия.md",
     "Грешность-и-Дары.md",
     "Альтернативные-Черты.md",
@@ -164,7 +165,6 @@
     "Атлетические Приёмы.md",
     "Астральные-Корабли.md",
     "Вера.md",
-    "Ключи Заклинаний.md",
     "Альтернативные Воззвания.md",
     "Алхимия.md",
     "Альтернативные Черты.md",
