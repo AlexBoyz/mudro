@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативные-Черты.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативные-Черты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Свойства Расширения Владений.md",
+                "file": "Альтернативные-Черты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Свойства Расширения Владений.md"
+                "file": "Альтернативные-Черты.md"
               }
             }
           }
@@ -148,8 +148,8 @@
   },
   "active": "51885c66a24d1051",
   "lastOpenFiles": [
-    "Домен Магии.md",
     "Свойства Расширения Владений.md",
+    "Домен Магии.md",
     "Домен Резни.md",
     "Домен Сражения.md",
     "Домен-Пустоты.md",
