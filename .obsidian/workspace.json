@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Грешность-и-Дары.md",
                 "mode": "source",
                 "source": false
               }
@@ -85,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Грешность-и-Дары.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md",
+                "file": "Грешность-и-Дары.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Обучение-Навыкам-и-Чертам.md"
+                "file": "Грешность-и-Дары.md"
               }
             }
           }
@@ -148,6 +148,7 @@
   },
   "active": "51885c66a24d1051",
   "lastOpenFiles": [
+    "Обучение-Навыкам-и-Чертам.md",
     "Альтернативный-Патч.md",
     "Вера.md",
     "Альтернативные-Черты.md",
@@ -173,7 +174,6 @@
     "Альтернативное Оружие.md",
     "Пассивная Концентрация.md",
     "Правила Сковок и Модификации.md",
-    "Грешность и Дары.md",
     "Без названия"
   ]
 }
