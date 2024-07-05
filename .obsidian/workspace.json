@@ -18,8 +18,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "4393642d5499aecd",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Манипуляция Душами.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -85,7 +98,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Манипуляция Душами.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -102,7 +115,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральные-Корабли.md",
+                "file": "Манипуляция Душами.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -125,7 +138,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральные-Корабли.md"
+                "file": "Манипуляция Душами.md"
               }
             }
           }
@@ -146,8 +159,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "51885c66a24d1051",
+  "active": "4393642d5499aecd",
   "lastOpenFiles": [
+    "Алхимия.md",
+    "Манипуляция Душами.md",
+    "Астральные-Корабли.md",
     "Свойства Расширения Владений.md",
     "Грешность-и-Дары.md",
     "Обучение-Навыкам-и-Чертам.md",
@@ -166,14 +182,11 @@
     "Магические-Предметы.md",
     "Атлетические-Приёмы.md",
     "Атлетические Приёмы.md",
-    "Астральные-Корабли.md",
     "Альтернативные Воззвания.md",
-    "Алхимия.md",
     "Альтернативные Черты.md",
     "Магические Предметы.md",
     "Альтернативное Оружие.md",
     "Пассивная Концентрация.md",
-    "Правила Сковок и Модификации.md",
     "Без названия"
   ]
 }
