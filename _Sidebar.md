@@ -1,4 +1,5 @@
-![](https://avatars.githubusercontent.com/u/52082573?s=24&v=4) [##Главная](https://github.com/CatacombNoop/ktms-tokens/wiki)
+![](https://avatars.githubusercontent.com/u/52082573?s=24&v=4) \
+[Главная](https://github.com/CatacombNoop/ktms-tokens/wiki)
 
 <details><summary><b>Дополнения и Изменения Правил</b></summary>
 
