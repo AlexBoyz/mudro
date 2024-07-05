@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -173,8 +173,8 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
-    "_Sidebar.md",
     "Home.md",
+    "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
     "Манипуляция Душами.md",
     "Металлы.md",
