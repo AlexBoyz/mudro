@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические-Предметы.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -173,6 +173,8 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Магические-Предметы.md",
+    "Алхимия.md",
     "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
@@ -180,7 +182,6 @@
     "Металлы.md",
     "Атлетические-Приёмы.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
-    "Алхимия.md",
     "Астральные-Корабли.md",
     "Свойства Расширения Владений.md",
     "Грешность-и-Дары.md",
@@ -197,7 +198,6 @@
     "Ключи Заклинаний.md",
     "Астральный-План.md",
     "После Инцидента (Новый Мир).md",
-    "Магические-Предметы.md",
     "Атлетические Приёмы.md",
     "Без названия"
   ]
