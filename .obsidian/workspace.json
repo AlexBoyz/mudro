@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Магические-Предметы.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Магические-Предметы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Магические-Предметы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Алхимия.md"
+                "file": "Магические-Предметы.md"
               }
             }
           }
@@ -173,9 +173,9 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Алхимия.md",
     "Магические-Предметы.md",
     "Альтернативное Оружие.md",
-    "Алхимия.md",
     "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
