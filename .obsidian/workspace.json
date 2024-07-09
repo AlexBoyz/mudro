@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Домен-Пустоты.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Домен-Пустоты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Домен-Пустоты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Алхимия.md"
+                "file": "Домен-Пустоты.md"
               }
             }
           }
@@ -173,9 +173,10 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Домен Магии.md",
+    "Алхимия.md",
     "Магические-Предметы.md",
     "Ключи Заклинаний.md",
-    "Алхимия.md",
     "Альтернативное Оружие.md",
     "Home.md",
     "_Sidebar.md",
@@ -191,7 +192,6 @@
     "Альтернативный-Патч.md",
     "Вера.md",
     "Альтернативные-Черты.md",
-    "Домен Магии.md",
     "Домен Резни.md",
     "Домен Сражения.md",
     "Домен-Пустоты.md",
