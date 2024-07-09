@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Обучение-Навыкам-и-Чертам.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен-Пустоты.md"
+                "file": "Обучение-Навыкам-и-Чертам.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Домен-Пустоты.md",
     "Домен Магии.md",
     "Алхимия.md",
     "Магические-Предметы.md",
@@ -194,7 +195,6 @@
     "Альтернативные-Черты.md",
     "Домен Резни.md",
     "Домен Сражения.md",
-    "Домен-Пустоты.md",
     "Домен Навыков.md",
     "Альтернативная Метамагия.md",
     "Астральный-План.md",
