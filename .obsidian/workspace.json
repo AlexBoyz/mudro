@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Металлы.md",
+                "file": "Домен-Пустоты.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Металлы.md",
+                "file": "Домен-Пустоты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Металлы.md",
+                "file": "Домен-Пустоты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Металлы.md"
+                "file": "Домен-Пустоты.md"
               }
             }
           }
@@ -173,6 +173,8 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Домен Резни.md",
+    "Металлы.md",
     "Мутации.md",
     "После Инцидента (Новый Мир).md",
     "Создание Магических Предметов.md",
@@ -193,12 +195,10 @@
     "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
-    "Металлы.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Астральные-Корабли.md",
     "Грешность-и-Дары.md",
     "Альтернативный-Патч.md",
-    "Вера.md",
     "Без названия"
   ]
 }
