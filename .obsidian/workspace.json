@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Сфера Планов.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Сфера Планов.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Сфера Планов.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативные-Черты.md"
+                "file": "Сфера Планов.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Альтернативные-Черты.md",
     "Альтернативная Метамагия.md",
     "Лор и Внутреигровое/📜 Смерти.md",
     "Домен-Пустоты.md",
@@ -185,7 +186,6 @@
     "Опьянение.md",
     "Манипуляция Душами.md",
     "Атлетические-Приёмы.md",
-    "Альтернативные-Черты.md",
     "⚔️ Домен Инквизиции.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Магии.md",
