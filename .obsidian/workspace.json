@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "⚔️ Абсолютный Чемпион.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "⚔️ Абсолютный Чемпион.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "⚔️ Абсолютный Чемпион.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические-Предметы.md"
+                "file": "⚔️ Абсолютный Чемпион.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Магические-Предметы.md",
     "Сфера Планов.md",
     "Альтернативные-Черты.md",
     "Альтернативная Метамагия.md",
@@ -191,7 +192,6 @@
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Магии.md",
     "Алхимия.md",
-    "Магические-Предметы.md",
     "Ключи Заклинаний.md",
     "Альтернативное Оружие.md",
     "Home.md",
