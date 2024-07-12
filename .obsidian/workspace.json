@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Правила Уровней.md",
+                "file": "Домен-Пустоты.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Правила Уровней.md",
+                "file": "Домен-Пустоты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Правила Уровней.md",
+                "file": "Домен-Пустоты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Правила Уровней.md"
+                "file": "Домен-Пустоты.md"
               }
             }
           }
@@ -173,6 +173,7 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
+    "Правила Уровней.md",
     "Домен-Пустоты.md",
     "⚔️ Абсолютный Чемпион.md",
     "Магические-Предметы.md",
@@ -198,7 +199,6 @@
     "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
-    "Астральные-Корабли.md",
     "Без названия"
   ]
 }
