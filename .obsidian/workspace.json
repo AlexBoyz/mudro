@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Домен Резни.md",
                 "mode": "source",
                 "source": false
               }
@@ -94,7 +94,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 528.5
+    "width": 527.5
   },
   "right": {
     "id": "9be18c9cc9e62467",
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Домен Резни.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен-Пустоты.md",
+                "file": "Домен Резни.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен-Пустоты.md"
+                "file": "Домен Резни.md"
               }
             }
           }
@@ -173,10 +173,10 @@
   },
   "active": "1b23b96bb416cd17",
   "lastOpenFiles": [
-    "Домен Сражения.md",
     "Домен-Пустоты.md",
-    "Свойства Расширения Владений.md",
+    "Домен Сражения.md",
     "Домен Резни.md",
+    "Свойства Расширения Владений.md",
     "Правила Уровней.md",
     "⚔️ Абсолютный Чемпион.md",
     "Магические-Предметы.md",
