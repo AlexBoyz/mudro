@@ -42,9 +42,21 @@
                 "source": false
               }
             }
+          },
+          {
+            "id": "260f709ebb1e3d17",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Акробатические-Приёмы.md",
+                "mode": "source",
+                "source": false
+              }
+            }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -110,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Вера.md",
+                "file": "Акробатические-Приёмы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Вера.md",
+                "file": "Акробатические-Приёмы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Вера.md"
+                "file": "Акробатические-Приёмы.md"
               }
             }
           }
@@ -171,8 +183,14 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "1b23b96bb416cd17",
+  "active": "260f709ebb1e3d17",
   "lastOpenFiles": [
+    "Альтернативный-Патч.md",
+    "Астральные-Корабли.md",
+    "Астральный-План.md",
+    "Атлетические-Приёмы.md",
+    "Акробатические-Приёмы.md",
+    "Вера.md",
     "Домен Резни.md",
     "Домен Сражения.md",
     "Домен-Пустоты.md",
@@ -190,15 +208,9 @@
     "Создание Магических Предметов.md",
     "Опьянение.md",
     "Манипуляция Душами.md",
-    "Атлетические-Приёмы.md",
     "⚔️ Домен Инквизиции.md",
     "Обучение-Навыкам-и-Чертам.md",
     "Домен Магии.md",
-    "Алхимия.md",
-    "Ключи Заклинаний.md",
-    "Альтернативное Оружие.md",
-    "Home.md",
-    "_Sidebar.md",
     "Без названия"
   ]
 }
