@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Акробатические-Приёмы.md",
+                "file": "Грешность-и-Дары.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Акробатические-Приёмы.md",
+                "file": "Грешность-и-Дары.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Акробатические-Приёмы.md",
+                "file": "Грешность-и-Дары.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Акробатические-Приёмы.md"
+                "file": "Грешность-и-Дары.md"
               }
             }
           }
@@ -185,11 +185,11 @@
   },
   "active": "260f709ebb1e3d17",
   "lastOpenFiles": [
+    "Акробатические-Приёмы.md",
     "Альтернативный-Патч.md",
     "Астральные-Корабли.md",
     "Астральный-План.md",
     "Атлетические-Приёмы.md",
-    "Акробатические-Приёмы.md",
     "Вера.md",
     "Домен Резни.md",
     "Домен Сражения.md",
