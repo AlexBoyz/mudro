@@ -49,14 +49,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "Металлы.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "29090ea8fd3473b7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "⚔️ Паладин Рвения.md",
                 "mode": "source",
                 "source": false
               }
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -122,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "⚔️ Паладин Рвения.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативные-Черты.md",
+                "file": "⚔️ Паладин Рвения.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативные-Черты.md"
+                "file": "⚔️ Паладин Рвения.md"
               }
             }
           }
@@ -183,8 +195,12 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "260f709ebb1e3d17",
+  "active": "29090ea8fd3473b7",
   "lastOpenFiles": [
+    "⚔️ Паладин Адский Рыцарь.md",
+    "⚔️ Паладин Рвения.md",
+    "Металлы.md",
+    "Альтернативные-Черты.md",
     "Грешность-и-Дары.md",
     "Акробатические-Приёмы.md",
     "Альтернативный-Патч.md",
@@ -200,17 +216,13 @@
     "⚔️ Абсолютный Чемпион.md",
     "Магические-Предметы.md",
     "Сфера Планов.md",
-    "Альтернативные-Черты.md",
     "Альтернативная Метамагия.md",
     "Лор и Внутреигровое/📜 Смерти.md",
-    "Металлы.md",
     "Мутации.md",
     "После Инцидента (Новый Мир).md",
     "Создание Магических Предметов.md",
     "Опьянение.md",
     "Манипуляция Душами.md",
-    "⚔️ Домен Инквизиции.md",
-    "Обучение-Навыкам-и-Чертам.md",
     "Без названия"
   ]
 }
