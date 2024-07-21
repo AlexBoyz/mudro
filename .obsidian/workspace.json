@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "⚔️ Паладин Рвения.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "⚔️ Паладин Рвения.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "⚔️ Паладин Рвения.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "⚔️ Паладин Рвения.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -197,8 +197,9 @@
   },
   "active": "29090ea8fd3473b7",
   "lastOpenFiles": [
-    "⚔️ Паладин Адский Рыцарь.md",
+    "Home.md",
     "⚔️ Паладин Рвения.md",
+    "⚔️ Паладин Адский Рыцарь.md",
     "Металлы.md",
     "Альтернативные-Черты.md",
     "Грешность-и-Дары.md",
@@ -222,7 +223,6 @@
     "После Инцидента (Новый Мир).md",
     "Создание Магических Предметов.md",
     "Опьянение.md",
-    "Манипуляция Душами.md",
     "Без названия"
   ]
 }
