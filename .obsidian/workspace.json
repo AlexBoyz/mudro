@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Резни.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Резни.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Сражения.md",
+                "file": "Домен Резни.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Сражения.md"
+                "file": "Домен Резни.md"
               }
             }
           }
@@ -197,6 +197,7 @@
   },
   "active": "29090ea8fd3473b7",
   "lastOpenFiles": [
+    "Домен Сражения.md",
     "_Sidebar.md",
     "Home.md",
     "⚔️ Паладин Рвения.md",
@@ -211,7 +212,6 @@
     "Атлетические-Приёмы.md",
     "Вера.md",
     "Домен Резни.md",
-    "Домен Сражения.md",
     "Домен-Пустоты.md",
     "Свойства Расширения Владений.md",
     "Правила Уровней.md",
