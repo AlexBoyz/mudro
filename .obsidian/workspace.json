@@ -4,47 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "bb18ed4c054e0f25",
+        "id": "e200b2475482f89c",
         "type": "tabs",
         "children": [
           {
-            "id": "51885c66a24d1051",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Астральные-Корабли.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "4393642d5499aecd",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Манипуляция Душами.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "1b23b96bb416cd17",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Вера.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "260f709ebb1e3d17",
+            "id": "b77de9fdb100a1b1",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -54,33 +18,8 @@
                 "source": false
               }
             }
-          },
-          {
-            "id": "29090ea8fd3473b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Домен Резни.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
-            "id": "e1423a262f63c16e",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Магические-Предметы.md",
-                "mode": "source",
-                "source": false
-              }
-            }
           }
-        ],
-        "currentTab": 5
+        ]
       }
     ],
     "direction": "vertical"
@@ -146,7 +85,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Металлы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +102,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Металлы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +125,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические-Предметы.md"
+                "file": "Металлы.md"
               }
             }
           }
@@ -207,16 +146,17 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "e1423a262f63c16e",
+  "active": "b77de9fdb100a1b1",
   "lastOpenFiles": [
+    "Божественные Шифры.md",
+    "Домен Сражения.md",
+    "Домен-Пустоты.md",
+    "Домен Резни.md",
+    "После Инцидента (Новый Мир).md",
     "Ключи Заклинаний.md",
     "Магические-Предметы.md",
-    "Домен-Пустоты.md",
-    "Домен Сражения.md",
-    "Без названия.md",
     "Астральные-Корабли.md",
     "Таблица урона.md",
-    "Домен Резни.md",
     "_Sidebar.md",
     "Home.md",
     "⚔️ Паладин Рвения.md",
@@ -234,7 +174,6 @@
     "⚔️ Абсолютный Чемпион.md",
     "Сфера Планов.md",
     "Альтернативная Метамагия.md",
-    "Лор и Внутреигровое/📜 Смерти.md",
     "Без названия"
   ]
 }
