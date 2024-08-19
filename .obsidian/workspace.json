@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Маларвийский Перевал.md"
+                "file": "Home.md"
               }
             }
           }
@@ -171,10 +171,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "01d020945c28b9c6",
+  "active": "44014cb2b79ea4ab",
   "lastOpenFiles": [
-    "Без названия.md",
+    "_Sidebar.md",
     "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
+    "Без названия.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Домен Магии.md",
     "Альтернативный-Патч.md",
@@ -189,7 +190,6 @@
     "Магические-Предметы.md",
     "Астральные-Корабли.md",
     "Таблица урона.md",
-    "_Sidebar.md",
     "Home.md",
     "⚔️ Паладин Рвения.md",
     "⚔️ Паладин Адский Рыцарь.md",
