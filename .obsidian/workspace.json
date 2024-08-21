@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Лазурные Демоны.md",
+                "file": "Магические-Предметы.md",
                 "mode": "source",
                 "source": false
               }
@@ -73,7 +73,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "Левиа",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -90,7 +90,8 @@
               "state": {}
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -110,7 +111,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Лазурные Демоны.md",
+                "file": "Магические-Предметы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +128,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Лазурные Демоны.md",
+                "file": "Магические-Предметы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +151,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Лазурные Демоны.md"
+                "file": "Магические-Предметы.md"
               }
             }
           }
@@ -173,6 +174,7 @@
   },
   "active": "44014cb2b79ea4ab",
   "lastOpenFiles": [
+    "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Ликвидаторы.md",
     "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
     "Алхимия.md",
@@ -198,7 +200,6 @@
     "Альтернативные-Черты.md",
     "Грешность-и-Дары.md",
     "Акробатические-Приёмы.md",
-    "Астральный-План.md",
     "Без названия"
   ]
 }
