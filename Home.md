@@ -1,6 +1,6 @@
 Здесь будет расположена важная информация по игре КТМС включая механические, так и лоровые подробности
 
-<details><summary><b>Токены и Картинки</b></summary>
+<details><summary><h3>Токены и Картинки</h3></summary>
 
 [Основные Токены](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_main/README.md)\
 [Основные Токены 2](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_main2/README.md)\
@@ -9,10 +9,9 @@
 [Иконки Доп.](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_icons2/README.md)\
 [Эффекты](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_sfx/README.md)\
 [Одиум](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_odium/README.md)\
-[Карты](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_maps/README.md)\
+[Карты](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_maps/README.md)
 
 </details>
-
 
 ### Дополнения и Изменения Правил
 [**Альтернативный Патч**](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D0%BB%D1%8C%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D1%82%D0%B8%D0%B2%D0%BD%D1%8B%D0%B9-%D0%9F%D0%B0%D1%82%D1%87)\
