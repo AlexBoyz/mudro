@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "mode": "source",
                 "source": false
               }
@@ -109,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -126,7 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -149,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Альтернативный-Патч.md"
               }
             }
           }
@@ -172,8 +172,9 @@
   },
   "active": "b77de9fdb100a1b1",
   "lastOpenFiles": [
-    "_Sidebar.md",
+    "Альтернативные-Черты.md",
     "Home.md",
+    "_Sidebar.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Магические-Предметы.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
@@ -195,7 +196,6 @@
     "Таблица урона.md",
     "⚔️ Паладин Рвения.md",
     "⚔️ Паладин Адский Рыцарь.md",
-    "Альтернативные-Черты.md",
     "Грешность-и-Дары.md",
     "Акробатические-Приёмы.md",
     "Без названия"
