@@ -1,6 +1,6 @@
 Здесь будет расположена важная информация по игре КТМС включая механические, так и лоровые подробности
 
-<details><h3><summary><b>Токены и Картинки</b></summary></h3>
+<details><summary><b>Токены и Картинки</b></summary>
 
 [Основные Токены](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_main/README.md)\
 [Основные Токены 2](https://github.com/CatacombNoop/ktms-tokens/blob/main/images_main2/README.md)\
