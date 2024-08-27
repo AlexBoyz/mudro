@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -43,8 +43,7 @@
               }
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -73,7 +72,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "Левиа",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -90,8 +89,7 @@
               "state": {}
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -111,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -128,7 +126,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -151,7 +149,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические-Предметы.md"
+                "file": "Home.md"
               }
             }
           }
@@ -172,16 +170,17 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "44014cb2b79ea4ab",
+  "active": "b77de9fdb100a1b1",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "Home.md",
+    "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
+    "Магические-Предметы.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Ликвидаторы.md",
     "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
     "Алхимия.md",
-    "Home.md",
-    "_Sidebar.md",
     "Без названия.md",
-    "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Домен Магии.md",
     "Альтернативный-Патч.md",
     "Дополнительные Заклинания.md",
@@ -192,7 +191,6 @@
     "Домен Резни.md",
     "После Инцидента (Новый Мир).md",
     "Ключи Заклинаний.md",
-    "Магические-Предметы.md",
     "Астральные-Корабли.md",
     "Таблица урона.md",
     "⚔️ Паладин Рвения.md",
