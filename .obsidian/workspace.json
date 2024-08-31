@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Боевые Приёмы Альт. Воина.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Боевые Приёмы Альт. Воина.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Боевые Приёмы Альт. Воина.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Боевые Приёмы Альт. Воина.md"
               }
             }
           }
@@ -197,8 +197,8 @@
   },
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
-    "Home.md",
     "_Sidebar.md",
+    "Home.md",
     "Боевые Приёмы Альт. Воина.md",
     "Алхимия.md",
     "Магические-Предметы.md",
