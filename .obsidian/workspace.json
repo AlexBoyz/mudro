@@ -32,6 +32,18 @@
             }
           },
           {
+            "id": "1b4ea8d559c2746a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Боевые Приёмы А.Воина.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "0a1776d4365cc7b9",
             "type": "leaf",
             "state": {
@@ -56,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -122,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Боевые Приёмы А.Воина.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Алхимия.md",
+                "file": "Боевые Приёмы А.Воина.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Алхимия.md"
+                "file": "Боевые Приёмы А.Воина.md"
               }
             }
           }
@@ -183,8 +195,10 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "7850066ed407ccf5",
+  "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
+    "Алхимия.md",
+    "Боевые Приёмы А.Воина.md",
     "Магические-Предметы.md",
     "Вера.md",
     "Магические Предметы/Кровавый Пир.md",
@@ -200,7 +214,6 @@
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Ликвидаторы.md",
     "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
-    "Алхимия.md",
     "Без названия.md",
     "Домен Магии.md",
     "Дополнительные Заклинания.md",
@@ -211,7 +224,6 @@
     "Домен Резни.md",
     "После Инцидента (Новый Мир).md",
     "Ключи Заклинаний.md",
-    "Астральные-Корабли.md",
-    "Таблица урона.md"
+    "Астральные-Корабли.md"
   ]
 }
