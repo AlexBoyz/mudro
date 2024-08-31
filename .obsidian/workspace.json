@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -197,6 +197,7 @@
   },
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
+    "Home.md",
     "_Sidebar.md",
     "Боевые Приёмы Альт. Воина.md",
     "Алхимия.md",
@@ -209,7 +210,6 @@
     "Классы",
     "Альтернативный-Патч.md",
     "Альтернативные-Черты.md",
-    "Home.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Ликвидаторы.md",
