@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "mode": "source",
                 "source": false
               }
@@ -122,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Магические-Предметы.md",
+                "file": "Алхимия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Магические-Предметы.md"
+                "file": "Алхимия.md"
               }
             }
           }
@@ -185,6 +185,7 @@
   },
   "active": "7850066ed407ccf5",
   "lastOpenFiles": [
+    "Магические-Предметы.md",
     "Вера.md",
     "Магические Предметы/Кровавый Пир.md",
     "Магические Предметы/Богоубийца.md",
@@ -196,7 +197,6 @@
     "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜Степинская Область и имущество Мудрецов.md",
-    "Магические-Предметы.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
     "Лор и Внутреигровое/📜 Ликвидаторы.md",
     "Лор и Внутреигровое/📜 Маларвийский Перевал.md",
