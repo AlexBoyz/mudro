@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "После Инцидента (Новый Мир).md",
+                "file": "Домен Навыков.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "После Инцидента (Новый Мир).md",
+                "file": "Домен Навыков.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "После Инцидента (Новый Мир).md",
+                "file": "Домен Навыков.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "После Инцидента (Новый Мир).md"
+                "file": "Домен Навыков.md"
               }
             }
           }
@@ -197,6 +197,7 @@
   },
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
+    "После Инцидента (Новый Мир).md",
     "Домен Навыков.md",
     "Боевые Приёмы Альт. Воина.md",
     "_Sidebar.md",
@@ -223,7 +224,6 @@
     "Божественные Шифры.md",
     "Домен Сражения.md",
     "Домен Резни.md",
-    "После Инцидента (Новый Мир).md",
     "Ключи Заклинаний.md"
   ]
 }
