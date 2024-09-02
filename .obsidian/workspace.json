@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Альтернативные-Черты.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Альтернативные-Черты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домен Навыков.md",
+                "file": "Альтернативные-Черты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домен Навыков.md"
+                "file": "Альтернативные-Черты.md"
               }
             }
           }
@@ -197,8 +197,8 @@
   },
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
-    "После Инцидента (Новый Мир).md",
     "Домен Навыков.md",
+    "После Инцидента (Новый Мир).md",
     "Боевые Приёмы Альт. Воина.md",
     "_Sidebar.md",
     "Home.md",
