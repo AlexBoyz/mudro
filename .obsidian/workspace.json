@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "Акробатические-Приёмы.md",
                 "mode": "source",
                 "source": false
               }
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "Акробатические-Приёмы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "Акробатические-Приёмы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домены/Домен Навыков.md"
+                "file": "Акробатические-Приёмы.md"
               }
             }
           }
@@ -197,9 +197,9 @@
   },
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
+    "Домены/Домен Навыков.md",
     "Альтернативные-Черты.md",
     "Домены",
-    "Домены/Домен Навыков.md",
     "После Инцидента (Новый Мир).md",
     "Боевые Приёмы Альт. Воина.md",
     "_Sidebar.md",
