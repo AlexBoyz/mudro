@@ -37,7 +37,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Резни.md",
                 "mode": "source",
                 "source": false
               }
@@ -118,7 +118,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Резни.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -135,7 +135,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Резни.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -158,7 +158,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домены/Домен-Пустоты.md"
+                "file": "Домены/Домен Резни.md"
               }
             }
           }
@@ -182,9 +182,9 @@
   "active": "1b4ea8d559c2746a",
   "lastOpenFiles": [
     "Домены/Домен Сражения.md",
-    "Свойства Расширения Владений.md",
-    "Домены/Домен Резни.md",
     "Домены/Домен-Пустоты.md",
+    "Домены/Домен Резни.md",
+    "Свойства Расширения Владений.md",
     "Магические Предметы/Кисть Бога.md",
     "Домены/Домен Магии.md",
     "Магические-Предметы.md",
