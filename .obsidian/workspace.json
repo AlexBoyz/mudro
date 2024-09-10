@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Смерти.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Смерти.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Смерти.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Смерти.md"
+                "file": "Home.md"
               }
             }
           }
@@ -205,6 +205,8 @@
   },
   "active": "4ac11912783192df",
   "lastOpenFiles": [
+    "_Sidebar.md",
+    "Лор и Внутреигровое/📜 Смерти.md",
     "Синергия Хаоса.md",
     "Свойства Расширения Владений.md",
     "Домены/Домен Магии.md",
@@ -220,7 +222,6 @@
     "Магические-Предметы.md",
     "Домены/Вера.md",
     "Алхимия.md",
-    "Лор и Внутреигровое/📜 Смерти.md",
     "После Инцидента (Новый Мир).md",
     "Опьянение.md",
     "Смешивание Зелий и Вечные Зелья.md",
@@ -229,7 +230,6 @@
     "Альтернативные-Черты.md",
     "Домены",
     "Боевые Приёмы Альт. Воина.md",
-    "_Sidebar.md",
     "Home.md",
     "Магические Предметы/Кровавый Пир.md",
     "Магические Предметы",
