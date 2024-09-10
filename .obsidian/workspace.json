@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Синергия Хаоса.md",
+                "file": "Лор и Внутреигровое/📜 Смерти.md",
                 "mode": "source",
                 "source": false
               }
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Синергия Хаоса.md",
+                "file": "Лор и Внутреигровое/📜 Смерти.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Синергия Хаоса.md",
+                "file": "Лор и Внутреигровое/📜 Смерти.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Синергия Хаоса.md"
+                "file": "Лор и Внутреигровое/📜 Смерти.md"
               }
             }
           }
@@ -205,8 +205,8 @@
   },
   "active": "4ac11912783192df",
   "lastOpenFiles": [
-    "Свойства Расширения Владений.md",
     "Синергия Хаоса.md",
+    "Свойства Расширения Владений.md",
     "Домены/Домен Магии.md",
     "Градация Магии.md",
     "Грешность-и-Дары.md",
