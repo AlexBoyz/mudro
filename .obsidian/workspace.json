@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "mode": "source",
                 "source": false
               }
@@ -142,7 +142,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +159,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Альтернативный-Патч.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +182,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Альтернативный-Патч.md"
               }
             }
           }
@@ -205,11 +205,12 @@
   },
   "active": "4ac11912783192df",
   "lastOpenFiles": [
+    "Домены/Домен Магии.md",
+    "Магические Предметы/Синергия Хаоса.md",
+    "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
-    "Синергия Хаоса.md",
     "Свойства Расширения Владений.md",
-    "Домены/Домен Магии.md",
     "Градация Магии.md",
     "Грешность-и-Дары.md",
     "Домены/Домен Сражения.md",
@@ -230,7 +231,6 @@
     "Альтернативные-Черты.md",
     "Домены",
     "Боевые Приёмы Альт. Воина.md",
-    "Home.md",
     "Магические Предметы/Кровавый Пир.md",
     "Магические Предметы",
     "Классы"
