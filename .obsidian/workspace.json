@@ -68,6 +68,18 @@
             }
           },
           {
+            "id": "847e684d59cbf0e7",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "eabdba1103f50f94",
             "type": "leaf",
             "state": {
@@ -76,7 +88,7 @@
             }
           }
         ],
-        "currentTab": 4
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -142,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -159,7 +171,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативный-Патч.md",
+                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -182,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативный-Патч.md"
+                "file": "Лор и Внутреигровое/📜 Таблица Дней.md"
               }
             }
           }
@@ -203,8 +215,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "4ac11912783192df",
+  "active": "847e684d59cbf0e7",
   "lastOpenFiles": [
+    "Лор и Внутреигровое/📜 Башня.md",
+    "Лор и Внутреигровое/📜 Таблица Дней.md",
+    "Альтернативный-Патч.md",
     "Домены/Домен Магии.md",
     "Магические Предметы/Синергия Хаоса.md",
     "Home.md",
@@ -228,10 +243,7 @@
     "Смешивание Зелий и Вечные Зелья.md",
     "Акробатические-Приёмы.md",
     "Атлетические-Приёмы.md",
-    "Альтернативные-Черты.md",
     "Домены",
-    "Боевые Приёмы Альт. Воина.md",
-    "Магические Предметы/Кровавый Пир.md",
     "Магические Предметы",
     "Классы"
   ]
