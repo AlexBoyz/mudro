@@ -73,7 +73,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -154,7 +154,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +171,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Таблица Дней.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Лор и Внутреигровое/📜 Таблица Дней.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -217,13 +217,13 @@
   },
   "active": "847e684d59cbf0e7",
   "lastOpenFiles": [
-    "Лор и Внутреигровое/📜 Башня.md",
+    "Home.md",
+    "_Sidebar.md",
     "Лор и Внутреигровое/📜 Таблица Дней.md",
+    "Лор и Внутреигровое/📜 Башня.md",
     "Альтернативный-Патч.md",
     "Домены/Домен Магии.md",
     "Магические Предметы/Синергия Хаоса.md",
-    "Home.md",
-    "_Sidebar.md",
     "Лор и Внутреигровое/📜 Смерти.md",
     "Свойства Расширения Владений.md",
     "Градация Магии.md",
