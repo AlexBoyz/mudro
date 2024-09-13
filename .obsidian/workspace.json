@@ -80,6 +80,18 @@
             }
           },
           {
+            "id": "417dec5ad1769403",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Проверки и Сложность.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "eabdba1103f50f94",
             "type": "leaf",
             "state": {
@@ -88,7 +100,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -154,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Проверки и Сложность.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -171,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Проверки и Сложность.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -194,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Проверки и Сложность.md"
               }
             }
           }
@@ -215,10 +227,11 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "847e684d59cbf0e7",
+  "active": "417dec5ad1769403",
   "lastOpenFiles": [
-    "Home.md",
     "_Sidebar.md",
+    "Проверки и Сложность.md",
+    "Home.md",
     "Лор и Внутреигровое/📜 Таблица Дней.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Альтернативный-Патч.md",
@@ -242,7 +255,6 @@
     "Опьянение.md",
     "Смешивание Зелий и Вечные Зелья.md",
     "Акробатические-Приёмы.md",
-    "Атлетические-Приёмы.md",
     "Домены",
     "Магические Предметы",
     "Классы"
