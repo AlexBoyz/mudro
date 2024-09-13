@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Проверки и Сложность.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Проверки и Сложность.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Проверки и Сложность.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Проверки и Сложность.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -229,9 +229,9 @@
   },
   "active": "417dec5ad1769403",
   "lastOpenFiles": [
+    "Home.md",
     "_Sidebar.md",
     "Проверки и Сложность.md",
-    "Home.md",
     "Лор и Внутреигровое/📜 Таблица Дней.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Альтернативный-Патч.md",
