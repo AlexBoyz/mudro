@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "Домены/Домен-Пустоты.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "Домены/Домен-Пустоты.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Альтернативная Метамагия.md",
+                "file": "Домены/Домен-Пустоты.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Альтернативная Метамагия.md"
+                "file": "Домены/Домен-Пустоты.md"
               }
             }
           }
@@ -229,8 +229,8 @@
   },
   "active": "417dec5ad1769403",
   "lastOpenFiles": [
-    "Свойства Расширения Владений.md",
     "Альтернативная Метамагия.md",
+    "Свойства Расширения Владений.md",
     "Астральный-План.md",
     "_Sidebar.md",
     "Home.md",
