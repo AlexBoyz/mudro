@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Альтернативная Метамагия.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Альтернативная Метамагия.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Астральный-План.md",
+                "file": "Альтернативная Метамагия.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Астральный-План.md"
+                "file": "Альтернативная Метамагия.md"
               }
             }
           }
@@ -229,6 +229,7 @@
   },
   "active": "417dec5ad1769403",
   "lastOpenFiles": [
+    "Астральный-План.md",
     "Альтернативная Метамагия.md",
     "_Sidebar.md",
     "Home.md",
@@ -254,7 +255,6 @@
     "Алхимия.md",
     "После Инцидента (Новый Мир).md",
     "Опьянение.md",
-    "Смешивание Зелий и Вечные Зелья.md",
     "Домены",
     "Магические Предметы",
     "Классы"
