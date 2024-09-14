@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральный-План.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральный-План.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Астральный-План.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "Астральный-План.md"
               }
             }
           }
@@ -229,8 +229,9 @@
   },
   "active": "417dec5ad1769403",
   "lastOpenFiles": [
-    "Home.md",
+    "Альтернативная Метамагия.md",
     "_Sidebar.md",
+    "Home.md",
     "Проверки и Сложность.md",
     "Лор и Внутреигровое/📜 Таблица Дней.md",
     "Лор и Внутреигровое/📜 Башня.md",
@@ -254,7 +255,6 @@
     "После Инцидента (Новый Мир).md",
     "Опьянение.md",
     "Смешивание Зелий и Вечные Зелья.md",
-    "Акробатические-Приёмы.md",
     "Домены",
     "Магические Предметы",
     "Классы"
