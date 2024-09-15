@@ -85,7 +85,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Магии.md",
                 "mode": "source",
                 "source": false
               }
@@ -166,7 +166,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Магии.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -183,7 +183,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "Домены/Домен Магии.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -206,7 +206,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домены/Домен-Пустоты.md"
+                "file": "Домены/Домен Магии.md"
               }
             }
           }
@@ -229,8 +229,8 @@
   },
   "active": "417dec5ad1769403",
   "lastOpenFiles": [
-    "Очки Подвигов Федота.md",
     "Домены/Домен-Пустоты.md",
+    "Очки Подвигов Федота.md",
     "Альтернативная Метамагия.md",
     "Свойства Расширения Владений.md",
     "Астральный-План.md",
