@@ -97,7 +97,19 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Домены/Домен Времени.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "85ba6dd0d5b5a574",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "9999 год/Экипировка-Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -112,7 +124,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 8
       }
     ],
     "direction": "vertical"
@@ -178,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -195,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -218,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "9999 год/Экипировка-Будущего.md"
               }
             }
           }
@@ -239,10 +251,14 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "b55d967f73ac5870",
+  "active": "85ba6dd0d5b5a574",
   "lastOpenFiles": [
-    "Home.md",
+    "9999 год/Альтернативная смерть.md",
+    "9999 год/Экипировка-Будущего.md",
     "Домены/Домен Времени.md",
+    "9999 год",
+    "_Sidebar.md",
+    "Home.md",
     "Домены/Домен Резни.md",
     "Домены/Домен Сражения.md",
     "Магические-Предметы.md",
@@ -262,7 +278,6 @@
     "wiki_img/F8.png",
     "wiki_img",
     "Боевые Приёмы Альт. Воина.md",
-    "Без названия.md",
     "Домены/Домен Магии.md",
     "Домены/Домен Навыков.md",
     "Альтернативный-Патч.md",
@@ -272,12 +287,10 @@
     "Альтернативная Метамагия.md",
     "Свойства Расширения Владений.md",
     "Астральный-План.md",
-    "_Sidebar.md",
     "Проверки и Сложность.md",
     "Лор и Внутреигровое/📜 Таблица Дней.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Магические Предметы/Синергия Хаоса.md",
-    "Лор и Внутреигровое/📜 Смерти.md",
     "Домены",
     "Магические Предметы",
     "Классы"
