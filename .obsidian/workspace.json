@@ -109,7 +109,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -190,7 +190,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -207,7 +207,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домены/Домен-Пустоты.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -230,7 +230,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домены/Домен-Пустоты.md"
+                "file": "9999 год/Экипировка-Будущего.md"
               }
             }
           }
@@ -253,9 +253,9 @@
   },
   "active": "85ba6dd0d5b5a574",
   "lastOpenFiles": [
-    "9999 год/Экипировка-Будущего.md",
     "9999 год/Альтернативная смерть.md",
     "Домены/Домен-Пустоты.md",
+    "9999 год/Экипировка-Будущего.md",
     "Домены/Домен Магии.md",
     "Домены/Домен Сражения.md",
     "Домены/Домен Резни.md",
