@@ -121,7 +121,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Лор и Внутреигровое/📜 Эринтул.md",
                 "mode": "source",
                 "source": false
               }
@@ -202,7 +202,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Лор и Внутреигровое/📜 Эринтул.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -219,7 +219,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Лор и Внутреигровое/📜 Эринтул.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -242,7 +242,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Лор и Внутреигровое/📜 Эринтул.md"
               }
             }
           }
@@ -265,10 +265,10 @@
   },
   "active": "2accdb2fcacb7e66",
   "lastOpenFiles": [
+    "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Эринтул.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
-    "Home.md",
     "Домены/Домен-Пустоты.md",
     "Домены/Домен Сражения.md",
     "9999 год/Экипировка-Будущего.md",
