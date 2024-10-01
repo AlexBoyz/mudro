@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -97,7 +97,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -114,7 +114,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Домены/Домен Навыков.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -137,7 +137,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Домены/Домен Навыков.md"
+                "file": "9999 год/Экипировка-Будущего.md"
               }
             }
           }
@@ -160,8 +160,8 @@
   },
   "active": "26414242b1efd832",
   "lastOpenFiles": [
-    "9999 год/Экипировка-Будущего.md",
     "9999 год/Вещи Будущего.md",
+    "9999 год/Экипировка-Будущего.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
     "Домены/Домен-Пустоты.md",
