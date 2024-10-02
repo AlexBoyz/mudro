@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -110,7 +110,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +127,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -173,17 +173,17 @@
   },
   "active": "5a73ab72f778c0e6",
   "lastOpenFiles": [
+    "Home.md",
+    "_Sidebar.md",
+    "9999 год/Экипировка-Будущего.md",
     "9999 год/Планеры Будущего.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/Альтернативная смерть.md",
-    "9999 год/Экипировка-Будущего.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
     "Домены/Домен-Пустоты.md",
-    "Home.md",
     "Домены/Домен Времени.md",
     "Домены/Домен Магии.md",
-    "_Sidebar.md",
     "Альтернативный-Патч.md",
     "Свойства Расширения Владений.md",
     "Алхимия.md",
