@@ -32,6 +32,18 @@
             }
           },
           {
+            "id": "7e6e070147c818cb",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "9999 год/📜 Звёздогорск.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "34d5844fc24810a6",
             "type": "leaf",
             "state": {
@@ -44,7 +56,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -110,7 +122,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Вещи Будущего.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -127,7 +139,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Вещи Будущего.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -150,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Вещи Будущего.md"
+                "file": "9999 год/📜 Звёздогорск.md"
               }
             }
           }
@@ -171,10 +183,12 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "5a73ab72f778c0e6",
+  "active": "7e6e070147c818cb",
   "lastOpenFiles": [
-    "9999 год/Экипировка-Будущего.md",
+    "Лор и Внутреигровое/📜 Башня.md",
+    "9999 год/📜 Звёздогорск.md",
     "9999 год/Вещи Будущего.md",
+    "9999 год/Экипировка-Будущего.md",
     "9999 год/Планеры Будущего.md",
     "Home.md",
     "_Sidebar.md",
@@ -198,7 +212,6 @@
     "Магические-Предметы.md",
     "Ключи Заклинаний.md",
     "Манипуляция Душами.md",
-    "Магические Предметы/Богоубийца.md",
     "wiki_img/SWORDD4.png",
     "wiki_img/Vilia 2023-06-14-10-56.png",
     "wiki_img/SWORDD3.png",
@@ -207,7 +220,6 @@
     "wiki_img/SWORDD2.png",
     "wiki_img/SWORDD.png",
     "wiki_img/Malarw.png",
-    "wiki_img/README.md",
     "wiki_img/F9.png",
     "wiki_img/F8.png",
     "wiki_img",
