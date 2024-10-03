@@ -44,6 +44,18 @@
             }
           },
           {
+            "id": "ce54c4a884b56ca4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "9999 год/📜 Боги Убийцы.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "34d5844fc24810a6",
             "type": "leaf",
             "state": {
@@ -56,7 +68,7 @@
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -122,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "9999 год/📜 Боги Убийцы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -139,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "9999 год/📜 Боги Убийцы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -162,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md"
+                "file": "9999 год/📜 Боги Убийцы.md"
               }
             }
           }
@@ -183,16 +195,17 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "7e6e070147c818cb",
+  "active": "ce54c4a884b56ca4",
   "lastOpenFiles": [
+    "9999 год/📜 Звёздогорск.md",
+    "9999 год/📜 Боги Убийцы.md",
+    "9999 год/Альтернативная смерть.md",
     "9999 год/Вещи Будущего.md",
     "Home.md",
     "_Sidebar.md",
-    "9999 год/📜 Звёздогорск.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "9999 год/Экипировка-Будущего.md",
     "9999 год/Планеры Будущего.md",
-    "9999 год/Альтернативная смерть.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
     "Домены/Домен-Пустоты.md",
@@ -211,7 +224,6 @@
     "9999 год",
     "Магические-Предметы.md",
     "Ключи Заклинаний.md",
-    "Манипуляция Душами.md",
     "wiki_img/SWORDD4.png",
     "wiki_img/Vilia 2023-06-14-10-56.png",
     "wiki_img/SWORDD3.png",
