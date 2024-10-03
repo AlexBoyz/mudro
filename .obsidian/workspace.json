@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/📜 Боги Убийцы.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "mode": "source",
                 "source": false
               }
@@ -118,7 +118,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 346.5
+    "width": 369.5
   },
   "right": {
     "id": "9be18c9cc9e62467",
@@ -134,7 +134,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/📜 Боги Убийцы.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -151,7 +151,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/📜 Боги Убийцы.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -174,7 +174,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/📜 Боги Убийцы.md"
+                "file": "9999 год/📜 Звёздогорск.md"
               }
             }
           }
@@ -197,14 +197,14 @@
   },
   "active": "ce54c4a884b56ca4",
   "lastOpenFiles": [
+    "9999 год/Экипировка-Будущего.md",
+    "9999 год/📜 Боги Убийцы.md",
     "Home.md",
     "_Sidebar.md",
-    "9999 год/📜 Боги Убийцы.md",
     "9999 год/📜 Звёздогорск.md",
     "9999 год/Альтернативная смерть.md",
     "9999 год/Вещи Будущего.md",
     "Лор и Внутреигровое/📜 Башня.md",
-    "9999 год/Экипировка-Будущего.md",
     "9999 год/Планеры Будущего.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
