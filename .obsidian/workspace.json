@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Планеры Будущего.md",
+                "file": "9999 год/Вещи Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Планеры Будущего.md",
+                "file": "9999 год/Вещи Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Планеры Будущего.md",
+                "file": "9999 год/Вещи Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Планеры Будущего.md"
+                "file": "9999 год/Вещи Будущего.md"
               }
             }
           }
@@ -209,6 +209,7 @@
   },
   "active": "8e8f22f685ea83de",
   "lastOpenFiles": [
+    "9999 год/Планеры Будущего.md",
     "9999 год/Экипировка-Будущего.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/📜 Боги Убийцы.md",
@@ -218,7 +219,6 @@
     "_Sidebar.md",
     "9999 год/Альтернативная смерть.md",
     "Лор и Внутреигровое/📜 Башня.md",
-    "9999 год/Планеры Будущего.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
     "Домены/Домен-Пустоты.md",
