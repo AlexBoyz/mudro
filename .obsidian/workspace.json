@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "Астральные-Корабли.md",
                 "mode": "source",
                 "source": false
               }
@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Вещи Будущего.md",
+                "file": "9999 год/Планеры Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -146,7 +146,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Вещи Будущего.md",
+                "file": "9999 год/Планеры Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +163,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Вещи Будущего.md",
+                "file": "9999 год/Планеры Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +186,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Вещи Будущего.md"
+                "file": "9999 год/Планеры Будущего.md"
               }
             }
           }
@@ -209,11 +209,12 @@
   },
   "active": "8e8f22f685ea83de",
   "lastOpenFiles": [
-    "9999 год/Планеры Будущего.md",
     "9999 год/Экипировка-Будущего.md",
+    "Астральные-Корабли.md",
+    "9999 год/Планеры Будущего.md",
+    "9999 год/📜 Звёздогорск.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/📜 Боги Убийцы.md",
-    "9999 год/📜 Звёздогорск.md",
     "9999 год/📜 Звания.md",
     "Home.md",
     "_Sidebar.md",
@@ -235,7 +236,6 @@
     "Лор и Внутреигровое/📜 Эринтул.md",
     "Лор и Внутреигровое/📜 Частичная История За Полтора Года.md",
     "9999 год",
-    "Магические-Предметы.md",
     "wiki_img/SWORDD4.png",
     "wiki_img/Vilia 2023-06-14-10-56.png",
     "wiki_img/SWORDD3.png",
