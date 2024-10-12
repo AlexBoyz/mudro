@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -61,7 +61,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "9999 год/Планеры Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -79,8 +79,7 @@
               }
             }
           }
-        ],
-        "currentTab": 4
+        ]
       }
     ],
     "direction": "vertical"
@@ -146,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -163,7 +162,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -186,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/📜 Звёздогорск.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -207,17 +206,17 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "8e8f22f685ea83de",
+  "active": "26414242b1efd832",
   "lastOpenFiles": [
+    "Home.md",
     "9999 год/Экипировка-Будущего.md",
-    "9999 год/📜 Звёздогорск.md",
+    "9999 год/Вещи Будущего.md",
     "9999 год/Планеры Будущего.md",
+    "9999 год/📜 Звёздогорск.md",
     "Астральные-Корабли.md",
     "9999 год/Альтернативная смерть.md",
-    "9999 год/Вещи Будущего.md",
     "9999 год/📜 Боги Убийцы.md",
     "9999 год/📜 Звания.md",
-    "Home.md",
     "_Sidebar.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Домены/Домен Навыков.md",
