@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "mode": "source",
                 "source": false
               }
@@ -145,7 +145,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Экипировка-Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -185,7 +185,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "9999 год/Экипировка-Будущего.md"
               }
             }
           }
@@ -208,6 +208,7 @@
   },
   "active": "26414242b1efd832",
   "lastOpenFiles": [
+    "_Sidebar.md",
     "Home.md",
     "9999 год/Экипировка-Будущего.md",
     "9999 год/Вещи Будущего.md",
@@ -217,7 +218,6 @@
     "9999 год/Альтернативная смерть.md",
     "9999 год/📜 Боги Убийцы.md",
     "9999 год/📜 Звания.md",
-    "_Sidebar.md",
     "Лор и Внутреигровое/📜 Башня.md",
     "Домены/Домен Навыков.md",
     "Яблоки Навыков.md",
