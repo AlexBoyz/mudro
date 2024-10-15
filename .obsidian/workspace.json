@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Черты Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Черты Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "9999 год/Черты Будущего.md"
               }
             }
           }
@@ -231,14 +231,14 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "8e552a1445c02c50",
+  "active": "ce0ecf2ae4cce15a",
   "lastOpenFiles": [
+    "9999 год/Боевые Стили Будущего.md",
+    "9999 год/Черты Будущего.md",
+    "9999 год/Оружие-Будущего.md",
+    "_Sidebar.md",
     "Home.md",
     "9999 год/Экипировка-Будущего.md",
-    "_Sidebar.md",
-    "9999 год/Оружие-Будущего.md",
-    "9999 год/Черты Будущего.md",
-    "9999 год/Боевые Стили Будущего.md",
     "Дополнения и изменения правил/Металлы.md",
     "Магия/Синергия Хаоса.md",
     "Дополнения и изменения правил/Акробатические-Приёмы.md",
