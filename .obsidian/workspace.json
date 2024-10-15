@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "_Sidebar.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "_Sidebar.md"
               }
             }
           }
@@ -233,6 +233,7 @@
   },
   "active": "8e552a1445c02c50",
   "lastOpenFiles": [
+    "Home.md",
     "9999 год/Экипировка-Будущего.md",
     "_Sidebar.md",
     "9999 год/Оружие-Будущего.md",
@@ -256,7 +257,6 @@
     "Магия/Алхимия.md",
     "Домены и Божественность/Домен Времени.md",
     "Домены и Божественность/Домен Навыков.md",
-    "Home.md",
     "9999 год/Альтернативная смерть.md",
     "9999 год/📜 Звания.md",
     "Лор и Внутреигровое/📜 Башня.md",
