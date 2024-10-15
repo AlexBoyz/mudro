@@ -104,7 +104,7 @@
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Черты Будущего.md",
+                "file": "9999 год/Боевые Стили Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Черты Будущего.md",
+                "file": "9999 год/Боевые Стили Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Черты Будущего.md"
+                "file": "9999 год/Боевые Стили Будущего.md"
               }
             }
           }
@@ -231,10 +231,10 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "7e6e070147c818cb",
+  "active": "8e8f22f685ea83de",
   "lastOpenFiles": [
-    "9999 год/Оружие-Будущего.md",
     "9999 год/Черты Будущего.md",
+    "9999 год/Оружие-Будущего.md",
     "9999 год/Экипировка-Будущего.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/Боевые Стили Будущего.md",
