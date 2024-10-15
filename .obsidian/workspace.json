@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "Home.md",
                 "mode": "source",
                 "source": false
               }
@@ -170,7 +170,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "Home.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,7 +187,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md",
+                "file": "Home.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -210,7 +210,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Экипировка-Будущего.md"
+                "file": "Home.md"
               }
             }
           }
@@ -233,9 +233,9 @@
   },
   "active": "8e552a1445c02c50",
   "lastOpenFiles": [
+    "9999 год/Экипировка-Будущего.md",
     "_Sidebar.md",
     "9999 год/Оружие-Будущего.md",
-    "9999 год/Экипировка-Будущего.md",
     "9999 год/Черты Будущего.md",
     "9999 год/Боевые Стили Будущего.md",
     "Дополнения и изменения правил/Металлы.md",
