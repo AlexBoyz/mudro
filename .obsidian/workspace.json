@@ -115,8 +115,7 @@
               }
             }
           }
-        ],
-        "currentTab": 7
+        ]
       }
     ],
     "direction": "vertical"
@@ -182,7 +181,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +198,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md",
+                "file": "9999 год/📜 Звёздогорск.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -222,7 +221,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md"
+                "file": "9999 год/📜 Звёздогорск.md"
               }
             }
           }
@@ -243,13 +242,13 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "d597e207e5456e34",
+  "active": "26414242b1efd832",
   "lastOpenFiles": [
+    "9999 год/Оружие-Будущего.md",
     "9999 год/Внешность Оружия Будущего.md",
     "_Sidebar.md",
     "Home.md",
     "Pasted image 20241017221244.png",
-    "9999 год/Оружие-Будущего.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/Боевые Стили Будущего.md",
     "9999 год/Черты Будущего.md",
