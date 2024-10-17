@@ -116,7 +116,7 @@
             }
           }
         ],
-        "currentTab": 6
+        "currentTab": 7
       }
     ],
     "direction": "vertical"
@@ -182,7 +182,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Внешность Оружия Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +199,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "9999 год/Внешность Оружия Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "_Sidebar.md"
+                "file": "9999 год/Внешность Оружия Будущего.md"
               }
             }
           }
@@ -243,10 +243,10 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "ce0ecf2ae4cce15a",
+  "active": "d597e207e5456e34",
   "lastOpenFiles": [
-    "Home.md",
     "_Sidebar.md",
+    "Home.md",
     "Pasted image 20241017221244.png",
     "9999 год/Оружие-Будущего.md",
     "9999 год/Внешность Оружия Будущего.md",
