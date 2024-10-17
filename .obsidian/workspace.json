@@ -32,18 +32,6 @@
             }
           },
           {
-            "id": "ce0ecf2ae4cce15a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "9999 год/Оружие-Будущего.md",
-                "mode": "source",
-                "source": false
-              }
-            }
-          },
-          {
             "id": "8e552a1445c02c50",
             "type": "leaf",
             "state": {
@@ -92,6 +80,18 @@
             }
           },
           {
+            "id": "ce0ecf2ae4cce15a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "9999 год/Оружие-Будущего.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
             "id": "d597e207e5456e34",
             "type": "leaf",
             "state": {
@@ -116,7 +116,7 @@
             }
           }
         ],
-        "currentTab": 7
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -182,7 +182,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Внешность Оружия Будущего.md",
+                "file": "9999 год/Оружие-Будущего.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +199,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Внешность Оружия Будущего.md",
+                "file": "9999 год/Оружие-Будущего.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Внешность Оружия Будущего.md"
+                "file": "9999 год/Оружие-Будущего.md"
               }
             }
           }
@@ -243,15 +243,15 @@
       "command-palette:Открыть палитру команд": false
     }
   },
-  "active": "d597e207e5456e34",
+  "active": "ce0ecf2ae4cce15a",
   "lastOpenFiles": [
-    "9999 год/Оружие-Будущего.md",
+    "9999 год/Вещи Будущего.md",
     "9999 год/Внешность Оружия Будущего.md",
-    "Pasted image 20241017221244.png",
+    "9999 год/Оружие-Будущего.md",
     "9999 год/Боевые Стили Будущего.md",
+    "Pasted image 20241017221244.png",
     "9999 год/Черты Будущего.md",
     "9999 год/Экипировка-Будущего.md",
-    "9999 год/Вещи Будущего.md",
     "Дополнения и изменения правил/Металлы.md",
     "Божественность",
     "9999 год/📜 Звёздогорск.md",
