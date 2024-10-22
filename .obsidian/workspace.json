@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md",
+                "file": "Магия/Свойства Расширения Владений.md",
                 "mode": "source",
                 "source": false
               }
@@ -182,7 +182,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md",
+                "file": "Магия/Свойства Расширения Владений.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,7 +199,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md",
+                "file": "Магия/Свойства Расширения Владений.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -222,7 +222,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "9999 год/Оружие-Будущего.md"
+                "file": "Магия/Свойства Расширения Владений.md"
               }
             }
           }
@@ -245,8 +245,8 @@
   },
   "active": "e05d9b2714c06b41",
   "lastOpenFiles": [
-    "9999 год/Черты Будущего.md",
     "9999 год/Оружие-Будущего.md",
+    "9999 год/Черты Будущего.md",
     "Дополнения и изменения правил/Альтернативный-Патч.md",
     "9999 год/Вещи Будущего.md",
     "9999 год/Боевые Стили Будущего.md",
