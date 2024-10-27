@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Классы/Зельеварение для Алхимика.md",
                 "mode": "source",
                 "source": false
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Home.md",
+                "file": "Классы/Зельеварение для Алхимика.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +211,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Home.md",
+                "file": "Классы/Зельеварение для Алхимика.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +234,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Home.md"
+                "file": "Классы/Зельеварение для Алхимика.md"
               }
             }
           }
@@ -257,6 +257,7 @@
   },
   "active": "24d020568dfbf6bc",
   "lastOpenFiles": [
+    "Home.md",
     "_Sidebar.md",
     "Классы/Зельеварение для Алхимика.md",
     "Классы/Уточнения по Рыцарю Эхо.md",
@@ -280,7 +281,6 @@
     "Дополнения и изменения правил/Акробатические-Приёмы.md",
     "Домены и Божественность/Домен-Пустоты.md",
     "9999 год/📜 Звёздогорск.md",
-    "Home.md",
     "Pasted image 20241017221244.png",
     "Дополнения и изменения правил/Металлы.md",
     "Божественность",
