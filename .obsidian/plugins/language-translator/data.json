@@ -4,10 +4,10 @@
     "code": "ru"
   },
   "apiType": {
-    "text": "Builtin",
-    "value": "0"
+    "text": "Azure",
+    "value": "1"
   },
-  "translateApiUrl": "https://api.cognitive.microsofttranslator.com/translate?api-version=3.0",
+  "translateApiUrl": "",
   "maxCharacters": 2000,
   "token": "",
   "region": {
