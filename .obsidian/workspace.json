@@ -49,7 +49,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Классы/Зельеварение для Алхимика.md",
+                "file": "Магия/Магические-Предметы.md",
                 "mode": "source",
                 "source": false
               }
@@ -194,7 +194,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Классы/Зельеварение для Алхимика.md",
+                "file": "Магия/Магические-Предметы.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -211,7 +211,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Классы/Зельеварение для Алхимика.md",
+                "file": "Магия/Магические-Предметы.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               }
@@ -234,7 +234,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Классы/Зельеварение для Алхимика.md"
+                "file": "Магия/Магические-Предметы.md"
               }
             }
           }
@@ -257,9 +257,9 @@
   },
   "active": "24d020568dfbf6bc",
   "lastOpenFiles": [
+    "Классы/Зельеварение для Алхимика.md",
     "Home.md",
     "_Sidebar.md",
-    "Классы/Зельеварение для Алхимика.md",
     "Классы/Уточнения по Рыцарю Эхо.md",
     "Классы/⚔️ Паладин Убийца Магов.md",
     "Магия/Магические-Предметы.md",
