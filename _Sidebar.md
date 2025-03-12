@@ -75,6 +75,7 @@
 
 [Богоубийца](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%91%D0%BE%D0%B3%D0%BE%D1%83%D0%B1%D0%B8%D0%B9%D1%86%D0%B0)\
 [Кисть Бога](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9A%D0%B8%D1%81%D1%82%D1%8C-%D0%91%D0%BE%D0%B3%D0%B0)\
+[Божественный Пантеон](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%91%D0%BE%D0%B6%D0%B5%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9-%D0%9F%D0%B0%D0%BD%D1%82%D0%B5%D0%BE%D0%BD)\
 [Вера](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%92%D0%B5%D1%80%D0%B0)
 - [Домен Пустоты](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9F%D1%83%D1%81%D1%82%D0%BE%D1%82%D1%8B)
 - [Домен Сражения](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%A1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D1%8F)
@@ -82,9 +83,9 @@
 - [Домен Магии](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9C%D0%B0%D0%B3%D0%B8%D0%B8)
 - [Домен Навыков](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9D%D0%B0%D0%B2%D1%8B%D0%BA%D0%BE%D0%B2)
 - [Домен Времени](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
-- Домен Жизни
-- Домен Смерти
-- Домен Пространства
+- [Домен Жизни](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%96%D0%B8%D0%B7%D0%BD%D0%B8)
+- [Домен Смерти](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D0%B8)
+- [Домен Пространства](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9F%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0)
 
 </details>
 
