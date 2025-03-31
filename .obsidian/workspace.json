@@ -97,12 +97,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "_Sidebar.md",
+                "file": "Другие Миры/Протезы Эстеля.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "_Sidebar"
+              "title": "Протезы Эстеля"
             }
           }
         ],
@@ -250,8 +250,8 @@
   },
   "active": "0c2b7bf078b97f85",
   "lastOpenFiles": [
-    "Home.md",
     "_Sidebar.md",
+    "Home.md",
     "Другие Миры/Протезы Эстеля.md",
     "Магия/Синергия Хаоса.md",
     "Лор и Внутреигровое/📜 Лазурные Демоны.md",
