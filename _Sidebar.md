@@ -103,7 +103,8 @@
 [Астральный План](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%9F%D0%BB%D0%B0%D0%BD)\
 [Астральные Корабли](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%90%D1%81%D1%82%D1%80%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%9A%D0%BE%D1%80%D0%B0%D0%B1%D0%BB%D0%B8)\
 [Грешность и Дары](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%93%D1%80%D0%B5%D1%88%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%B8-%D0%94%D0%B0%D1%80%D1%8B)\
-[Предметы и устройства Эстеля](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D0%AD%D1%81%D1%82%D0%B5%D0%BB%D1%8F)
+[Предметы и устройства Эстеля](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%9F%D1%80%D0%B5%D0%B4%D0%BC%D0%B5%D1%82%D1%8B-%D0%B8-%D1%83%D1%81%D1%82%D1%80%D0%BE%D0%B9%D1%81%D1%82%D0%B2%D0%B0-%D0%AD%D1%81%D1%82%D0%B5%D0%BB%D1%8F)\
+[Протезы Эстеля](https://github.com/CatacombNoop/ktms-tokens/wiki/%F0%9F%93%9C-%D0%9F%D1%80%D0%BE%D1%82%D0%B5%D0%B7%D1%8B-%D0%AD%D1%81%D1%82%D0%B5%D0%BB%D1%8F)
 
 </details>
 
