@@ -86,7 +86,9 @@
 - [Домен Времени](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%92%D1%80%D0%B5%D0%BC%D0%B5%D0%BD%D0%B8)
 - [Домен Жизни](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%96%D0%B8%D0%B7%D0%BD%D0%B8)
 - [Домен Смерти](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%A1%D0%BC%D0%B5%D1%80%D1%82%D0%B8)
-- [Домен Пространства](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9F%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0)
+- [Домен Пространства](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%9F%D1%80%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D1%81%D1%82%D0%B2%D0%B0)  
+- [Домен Тьмы](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%A2%D1%8C%D0%BC%D1%8B)  
+- [Домен Скорости](https://github.com/CatacombNoop/ktms-tokens/wiki/%D0%94%D0%BE%D0%BC%D0%B5%D0%BD-%D0%A1%D0%BA%D0%BE%D1%80%D0%BE%D1%81%D1%82%D0%B8)  
 
 </details>
 
