@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Home.md",
+                "file": "Домены и Божественность/Домен Смерти.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Home"
+              "title": "Домен Смерти"
             }
           },
           {
@@ -237,9 +237,9 @@
   },
   "active": "095e7a1c8b1759b0",
   "lastOpenFiles": [
+    "Home.md",
     "Большой Лиловый Хлыст.md",
     "_Sidebar.md",
-    "Home.md",
     "Домены и Божественность/Домен-Тьмы.md",
     "Домены и Божественность/Домен Богоубийства.md",
     "Домены и Божественность/Домен Времени.md",
